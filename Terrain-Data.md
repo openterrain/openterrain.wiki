@@ -1,5 +1,7 @@
 # Terrain Data
 
+PLEASE ADD TO THIS LIST! We are looking for any free terrain data for anywhere in the world! Please include links.
+
 ## SRTM 90m
 
 CGIAR-CSI's post-processed claims to be the "highest quality SRTM dataset available."
