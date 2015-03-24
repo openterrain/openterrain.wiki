@@ -67,6 +67,8 @@ Information Science, 21:9, 983-1008.
 
 * http://earthexplorer.usgs.gov/ has links to more DEM and LIDAR data sources
 
+* Alaska: http://maps.dggs.alaska.gov/lidar
+
 # Landcover Data
 
 * [0.5 km MODIS-based Global Land Cover Climatology](http://landcover.usgs.gov/global_climatology.php)
