@@ -78,7 +78,6 @@ Information Science, 21:9, 983-1008.
  * [OpenTopography](http://opentopography.org) - Primarily hosts small scientific LiDAR collects but offers on-demand DEM processing and offers direct FTP access for bulk downloads if you ask.
  * [NOAA Digital Coast](http://coast.noaa.gov/dataregistry/search/collection) - Hosts NOAA and FEMA LiDAR in addition to assorted bathymetric datasets.
  * [USGS EROS](http://eros.usgs.gov/elevation-products) maintains a list of large elevation datasets produced by government entities.
- * [United States Interagency Elevation Inventory](http://www.coast.noaa.gov/inventory/) - A map of coverage for as many elevation datasets as possible.  Does not actually host data but tells you who does.
 
 ### Europe
 [EU-DEM (30m)](http://www.eea.europa.eu/data-and-maps/data/eu-dem)
@@ -109,3 +108,5 @@ Here's a list of more landcover sources: http://landcover.usgs.gov/landcoverdata
 # Bathymetry Data
 
 * [Measured and estimated seafloor topography](http://topex.ucsd.edu/WWW_html/mar_topo.html) from sonar data and satellite altimetry. Licensed for "educational, research and non-profit purposes", but needs permission for commercial use.
+
+* [GEBCO gridded bathymetry data](http://www.gebco.net/data_and_products/gridded_bathymetry_data) global  seafloor data with 30 arc-second resolution.
