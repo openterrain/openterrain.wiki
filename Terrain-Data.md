@@ -72,6 +72,7 @@ Information Science, 21:9, 983-1008.
 
 * USA
  * [Alaska](http://maps.dggs.alaska.gov/lidar)
+ * Washington - [Puget Sound LiDAR Consortium](http://pugetsoundlidar.ess.washington.edu/) has lots of LiDAR data for Western WA. They do require an account (free registration) to download the data.
 
 ### Europe
 [EU-DEM (30m)](http://www.eea.europa.eu/data-and-maps/data/eu-dem)
