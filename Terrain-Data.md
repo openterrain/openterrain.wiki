@@ -78,6 +78,11 @@ Information Science, 21:9, 983-1008.
 [EU-DEM (30m)](http://www.eea.europa.eu/data-and-maps/data/eu-dem)
 
 * [Austria (10m)](https://www.data.gv.at/katalog/dataset/b5de6975-417b-4320-afdb-eb2a9e2a1dbf)
+* https://data.qld.gov.au/ 
+* http://data.nsw.gov.au/ 
+* https://www.data.vic.gov.au/ 
+* http://data.act.gov.au/ 
+* https://www2.landgate.wa.gov.au/web/guest/about-slip …
 
 ### Oceania
 
