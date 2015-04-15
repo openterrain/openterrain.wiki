@@ -74,7 +74,8 @@ Information Science, 21:9, 983-1008.
  * [Alaska](http://maps.dggs.alaska.gov/lidar)
  * Washington - [Puget Sound LiDAR Consortium](http://pugetsoundlidar.ess.washington.edu/) has lots of LiDAR data for Western WA. They do require an account (free registration) to download the data.
  * [National Map](http://viewer.nationalmap.gov/viewer/) - In the process of updating elevation data to higher res where available.
- * [OpenTopography](http://opentopography.org) - Primarily hosts small scientific collects but offers on-demand DEM processing and offers direct FTP access for bulk downloads if you ask.
+ * [OpenTopography](http://opentopography.org) - Primarily hosts small scientific LiDAR collects but offers on-demand DEM processing and offers direct FTP access for bulk downloads if you ask.
+ * [NOAA Digital Coast](http://coast.noaa.gov/dataregistry/search/collection) - Hosts NOAA and FEMA LiDAR in addition to assorted bathymetric datasets.
 
 ### Europe
 [EU-DEM (30m)](http://www.eea.europa.eu/data-and-maps/data/eu-dem)
