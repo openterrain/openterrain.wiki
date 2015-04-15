@@ -78,11 +78,7 @@ Information Science, 21:9, 983-1008.
 [EU-DEM (30m)](http://www.eea.europa.eu/data-and-maps/data/eu-dem)
 
 * [Austria (10m)](https://www.data.gv.at/katalog/dataset/b5de6975-417b-4320-afdb-eb2a9e2a1dbf)
-* https://data.qld.gov.au/ 
-* http://data.nsw.gov.au/ 
-* https://www.data.vic.gov.au/ 
-* http://data.act.gov.au/ 
-* https://www2.landgate.wa.gov.au/web/guest/about-slip …
+* [Norway (10m)](http://data.kartverket.no/download/content/geodataprodukter?korttype=3595&aktualitet=All&datastruktur=All&dataskema=All)
 
 ### Oceania
 
@@ -91,6 +87,11 @@ Information Science, 21:9, 983-1008.
 ### Australia
 
 * [Australia sets from data.gov.au](https://data.gov.au/dataset?q=terrain&organization=geoscienceaustralia&sort=extras_harvest_portal+asc%2C+score+desc%2C+metadata_modified+desc&ext_bbox=&ext_prev_extent=95.2734375%2C-52.908902047770255%2C172.6171875%2C7.710991655433229) 
+* https://data.qld.gov.au/ 
+* http://data.nsw.gov.au/ 
+* https://www.data.vic.gov.au/ 
+* http://data.act.gov.au/ 
+* https://www2.landgate.wa.gov.au/web/guest/about-slip 
 
 # Landcover Data
 
