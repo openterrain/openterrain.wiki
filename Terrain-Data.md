@@ -99,3 +99,7 @@ Information Science, 21:9, 983-1008.
 * [ESA GlobCover (300m)](http://due.esrin.esa.int/page_globcover.php)
 
 Here's a list of more landcover sources: http://landcover.usgs.gov/landcoverdata.php
+
+# Bathymetry Data
+
+* [Measured and estimated seafloor topography](http://topex.ucsd.edu/WWW_html/mar_topo.html) from sonar data and satellite altimetry. Licensed for "educational, research and non-profit purposes", but needs permission for commercial use.
