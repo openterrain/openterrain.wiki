@@ -80,6 +80,7 @@ Information Science, 21:9, 983-1008.
  * [NOAA Digital Coast](http://coast.noaa.gov/dataregistry/search/collection) - Hosts NOAA and FEMA LiDAR in addition to assorted bathymetric datasets.
  * [USGS EROS](http://eros.usgs.gov/elevation-products) maintains a list of large elevation datasets produced by government entities.
  * [Nationwide LiDAR Datasets Wikipedia Page](http://en.wikipedia.org/wiki/) - Links to web portals.
+ * [Interagency Elevation Inventory](http://www.coast.noaa.gov/inventory/#) - Doesn't host data but tells you who does.  A lot of these datasets are located in a GIS office somewhere and if you call and ask.  Some just ask for a hard drive and return shipping, others charge between $50 - $500, some charge more, and some charge a ridiculous amount.
 
 ### Europe
 [EU-DEM (30m)](http://www.eea.europa.eu/data-and-maps/data/eu-dem)
