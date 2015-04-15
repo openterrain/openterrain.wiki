@@ -66,11 +66,25 @@ Information Science, 21:9, 983-1008.
 ## Other sources
 
 * http://earthexplorer.usgs.gov/ has links to more DEM and LIDAR data sources
+* [GEBCO bathymetry](http://www.gebco.net/data_and_products/gridded_bathymetry_data/gebco_30_second_grid/)
 
-* Alaska: http://maps.dggs.alaska.gov/lidar
+### North & South America
+
+* USA
+ * [Alaska](http://maps.dggs.alaska.gov/lidar)
+
+### Europe
+[EU-DEM (30m)](http://www.eea.europa.eu/data-and-maps/data/eu-dem)
+
+* [Austria (10m)](https://www.data.gv.at/katalog/dataset/b5de6975-417b-4320-afdb-eb2a9e2a1dbf)
+
+### Oceania
+
+* [New Zealand (8m)](https://data.linz.govt.nz/layer/1768-nz-8m-digital-elevation-model-2012/)
 
 # Landcover Data
 
 * [0.5 km MODIS-based Global Land Cover Climatology](http://landcover.usgs.gov/global_climatology.php)
+* [ESA GlobCover (300m)](http://due.esrin.esa.int/page_globcover.php)
 
 Here's a list of more landcover sources: http://landcover.usgs.gov/landcoverdata.php
