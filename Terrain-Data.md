@@ -83,6 +83,10 @@ Information Science, 21:9, 983-1008.
 
 * [New Zealand (8m)](https://data.linz.govt.nz/layer/1768-nz-8m-digital-elevation-model-2012/)
 
+### Australia
+
+* [Australia sets from data.gov.au](https://data.gov.au/dataset?q=terrain&organization=geoscienceaustralia&sort=extras_harvest_portal+asc%2C+score+desc%2C+metadata_modified+desc&ext_bbox=&ext_prev_extent=95.2734375%2C-52.908902047770255%2C172.6171875%2C7.710991655433229) 
+
 # Landcover Data
 
 * [0.5 km MODIS-based Global Land Cover Climatology](http://landcover.usgs.gov/global_climatology.php)
