@@ -67,6 +67,7 @@ Information Science, 21:9, 983-1008.
 
 * http://earthexplorer.usgs.gov/ has links to more DEM and LIDAR data sources
 * [GEBCO bathymetry](http://www.gebco.net/data_and_products/gridded_bathymetry_data/gebco_30_second_grid/)
+* There's a [list of datasets](http://www.laszip.org/#download-laz-data) on laszip.org
 
 ### North & South America
 
