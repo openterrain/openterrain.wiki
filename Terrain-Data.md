@@ -125,7 +125,7 @@ Global combined [topography/bathymetry data set based on SRTM30, manually edited
 
 ### Italy
 
-* [National Geoportal - 20m DTM WCS Service (~10 GB)](http://wms.pcn.minambiente.it/wcs/dtm_20m)
+* [National Geoportal - 20m DTM WCS Service](http://wms.pcn.minambiente.it/wcs/dtm_20m)
 
 # Landcover Data
 
