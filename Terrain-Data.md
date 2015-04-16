@@ -104,6 +104,9 @@ Global combined [topography/bathymetry data set based on SRTM30, manually edited
  * [Various US elevation datasets](https://catalog.data.gov/dataset?tags=ifsar) including the 30m, 10m and 3m NED, and some regional IFSAR derived elevation datasets.
  * [Vermont](http://vcgi.vermont.gov/opendata) Click Theme -> Elevation and Derived Products. 1m, 1.4m, 1.6m LiDAR-derived DEM, DSM, normalized DSM, Hillshade, contours, slope, and aspect. Raw LiDAR available [here](http://vcgi.vermont.gov/warehouse/products/ALL-LDR_MIX_LIDAR_STATE_ALL)
 
+* Canada
+ * Good [list of sources](http://canadiangis.com/data.php)
+
 ### Europe
 [EU-DEM (30m)](http://www.eea.europa.eu/data-and-maps/data/eu-dem)
 
