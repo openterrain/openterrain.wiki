@@ -113,7 +113,11 @@ Global combined [topography/bathymetry data set based on SRTM30, manually edited
 
 * [Austria (10m)](https://www.data.gv.at/katalog/dataset/b5de6975-417b-4320-afdb-eb2a9e2a1dbf)
 * [Norway (10m)](http://data.kartverket.no/download/content/geodataprodukter?korttype=3595&aktualitet=All&datastruktur=All&dataskema=All)
-* [UK OS Terrain (50m)] (https://www.ordnancesurvey.co.uk/opendatadownload/products.html)
+* [Switzerland](http://geolion.zh.ch/geodatensatz/show?nbid=2618) via @GISUster 
+* [Switzerland LIDAR links](http://maps.zh.ch/download/hoehen/2014/lidar/) via @GISUster
+* [Switzerland DTM](http://maps.zh.ch/download/hoehen/2014/dtm/) via @GISUster
+* [Switzerland DOM](http://maps.zh.ch/download/hoehen/2014/dom/) via @GISUster
+* [UK OS Terrain (50m)] (https://www.ordnancesurvey.co.uk/opendatadownload/products.html) via @charley_glynn
 
 ### Oceania
 
@@ -121,12 +125,12 @@ Global combined [topography/bathymetry data set based on SRTM30, manually edited
 
 ### Australia
 
-* [Australia sets from data.gov.au](https://data.gov.au/dataset?q=terrain&organization=geoscienceaustralia&sort=extras_harvest_portal+asc%2C+score+desc%2C+metadata_modified+desc&ext_bbox=&ext_prev_extent=95.2734375%2C-52.908902047770255%2C172.6171875%2C7.710991655433229) 
-* https://data.qld.gov.au/ 
-* http://data.nsw.gov.au/ 
-* https://www.data.vic.gov.au/ 
-* http://data.act.gov.au/ 
-* https://www2.landgate.wa.gov.au/web/guest/about-slip 
+* [Australia sets from data.gov.au](https://data.gov.au/dataset?q=terrain&organization=geoscienceaustralia&sort=extras_harvest_portal+asc%2C+score+desc%2C+metadata_modified+desc&ext_bbox=&ext_prev_extent=95.2734375%2C-52.908902047770255%2C172.6171875%2C7.710991655433229) via @AllanBarger
+* https://data.qld.gov.au/ via @AllanBarger
+* http://data.nsw.gov.au/ via @AllanBarger
+* https://www.data.vic.gov.au/ via @AllanBarger
+* http://data.act.gov.au/ via @AllanBarger
+* https://www2.landgate.wa.gov.au/web/guest/about-slip via @AllanBarger
 
 ### Italy
 
@@ -137,7 +141,11 @@ Global combined [topography/bathymetry data set based on SRTM30, manually edited
 * [0.5 km MODIS-based Global Land Cover Climatology](http://landcover.usgs.gov/global_climatology.php)
 * [ESA GlobCover (300m)](http://due.esrin.esa.int/page_globcover.php)
 
-Here's a list of more landcover sources: http://landcover.usgs.gov/landcoverdata.php
+Here's a list of more landcover sources: 
+* http://landcover.usgs.gov/landcoverdata.php
+* viewfinderpanoramas.org/dem3.html via @liedman
+* http://www.imagico.de/map/demsearch.php via @liedman
+* http://www.laszip.org 
 
 # Bathymetry Data
 
