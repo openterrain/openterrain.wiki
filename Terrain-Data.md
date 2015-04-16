@@ -108,7 +108,7 @@ Global combined [topography/bathymetry data set based on SRTM30, manually edited
 
 * [Austria (10m)](https://www.data.gv.at/katalog/dataset/b5de6975-417b-4320-afdb-eb2a9e2a1dbf)
 * [Norway (10m)](http://data.kartverket.no/download/content/geodataprodukter?korttype=3595&aktualitet=All&datastruktur=All&dataskema=All)
-* [UK OS Terrain 50m] (https://www.ordnancesurvey.co.uk/opendatadownload/products.html)
+* [UK OS Terrain (50m)] (https://www.ordnancesurvey.co.uk/opendatadownload/products.html)
 
 ### Oceania
 
