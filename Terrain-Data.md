@@ -63,6 +63,26 @@ Information Science, 21:9, 983-1008.
 
 [A Cartographic Perspectives article from 2010 with a useful list of sources](https://stamen.slack.com/files/alan/F03CL16GA/tait_2010_some_useful_digital_elevation_datasets.pdf)
 
+## SRTM30 plus / SRTM15 plus
+
+Global combined [topography/bathymetry data set in 30 second / 15 second resolution](http://topex.ucsd.edu/WWW_html/srtm30_plus.html), combining the following data sources:
+
+Topography:
+* USGS SRTM30
+* [GTOPO30](http://www1.gsi.go.jp/geowww/globalmap-gsi/gtopo30/gtopo30.html)
+
+Bathymetry:
+* [Smith and Sandwell 1 minute grid](http://topex.ucsd.edu/WWW_html/mar_topo.html)
+* [LDEO Ridge Multibeam Synthesis Project](http://ocean-ridge.ldeo.columbia.edu/general/html/home.html)
+* [JAMSTEC Data Site for Research Cruises](http://www.jamstec.go.jp/cruisedata/e/)
+* [NGDC Coastal Relief Model](http://www.ngdc.noaa.gov/mgg/coastal/coastal.html)
+* [International Bathymetric Chart of the Oceans](http://www.ngdc.noaa.gov/mgg/bathymetry/arctic/arctic.html)
+
+## CleanTOPO2
+
+Global combined [topography/bathymetry data set based on SRTM30, manually edited by Tom Patterson](http://www.shadedrelief.com/cleantopo2/index.html) of the US National Park Service to remove artifacts and balance the different levels of details. Specifically for use in cartography.
+
+##  
 ## Other sources
 
 * http://earthexplorer.usgs.gov/ has links to more DEM and LIDAR data sources
