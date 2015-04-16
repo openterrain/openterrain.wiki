@@ -123,6 +123,10 @@ Global combined [topography/bathymetry data set based on SRTM30, manually edited
 * http://data.act.gov.au/ 
 * https://www2.landgate.wa.gov.au/web/guest/about-slip 
 
+### Italy
+
+* [National Geoportal - 20m DTM WCS Service (~10 GB)](http://wms.pcn.minambiente.it/wcs/dtm_20m)
+
 # Landcover Data
 
 * [0.5 km MODIS-based Global Land Cover Climatology](http://landcover.usgs.gov/global_climatology.php)
