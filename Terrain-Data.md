@@ -125,6 +125,7 @@ Global combined [topography/bathymetry data set based on SRTM30, manually edited
 * [Denmark DTM (0,4m)] (http://download.kortforsyningen.dk/content/dhmterr%C3%A6n-04-m-grid)
 * [Denmark DSM (1,6m)] (http://download.kortforsyningen.dk/content/dhm-2007overflade-16-m-grid)
 * [Denmark DSM (0,4m)] (http://download.kortforsyningen.dk/content/dhmoverflade-04-m-grid)
+* [Sweden (50m)] (http://www.lantmateriet.se/hacket#faq:gsd-hojddata-grid-50)
 
 ###Finland
 * [Overall download site, for FTP options] ( http://kartat.kapsi.fi/)
