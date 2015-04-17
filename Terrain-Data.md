@@ -124,6 +124,11 @@ Global combined [topography/bathymetry data set based on SRTM30, manually edited
 * [Denmark DSM (1,6m)] (http://download.kortforsyningen.dk/content/dhm-2007overflade-16-m-grid)
 * [Denmark DSM (0,4m)] (http://download.kortforsyningen.dk/content/dhmoverflade-04-m-grid)
 
+###Finland
+* [Overall download site, for FTP options] ( http://kartat.kapsi.fi/)
+* [10m Full Country] (http://kartat.kapsi.fi/files/korkeusmalli_10m/hila_10m/etrs89/)
+* [2m Most of the Country] (http://kartat.kapsi.fi/files/korkeusmalli_2m/kaikki/etrs89/ascii_grid/)
+
 ### Oceania
 
 * [New Zealand (8m)](https://data.linz.govt.nz/layer/1768-nz-8m-digital-elevation-model-2012/)
