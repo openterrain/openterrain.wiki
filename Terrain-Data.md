@@ -118,6 +118,11 @@ Global combined [topography/bathymetry data set based on SRTM30, manually edited
 * [Switzerland DTM](http://maps.zh.ch/download/hoehen/2014/dtm/) via @GISUster
 * [Switzerland DOM](http://maps.zh.ch/download/hoehen/2014/dom/) via @GISUster
 * [UK OS Terrain (50m)] (https://www.ordnancesurvey.co.uk/opendatadownload/products.html) via @charley_glynn
+* [Denmark DTM (10m)] (http://download.kortforsyningen.dk/content/dhm-2007terr%C3%A6n-10-m-grid)
+* [Denmark DTM (1,6m)] (http://download.kortforsyningen.dk/content/dhm-2007terr%C3%A6n-16-m-grid)
+* [Denmark DTM (0,4m)] (http://download.kortforsyningen.dk/content/dhmterr%C3%A6n-04-m-grid)
+* [Denmark DSM (1,6m)] (http://download.kortforsyningen.dk/content/dhm-2007overflade-16-m-grid)
+* [Denmark DSM (0,4m)] (http://download.kortforsyningen.dk/content/dhmoverflade-04-m-grid)
 
 ### Oceania
 
