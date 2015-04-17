@@ -126,6 +126,9 @@ Global combined [topography/bathymetry data set based on SRTM30, manually edited
 * [Denmark DSM (1,6m)] (http://download.kortforsyningen.dk/content/dhm-2007overflade-16-m-grid)
 * [Denmark DSM (0,4m)] (http://download.kortforsyningen.dk/content/dhmoverflade-04-m-grid)
 * [Sweden (50m)] (http://www.lantmateriet.se/hacket#faq:gsd-hojddata-grid-50)
+* [The Netherlands (AHN2, variety of forms)] (https://www.pdok.nl/nl/search/node/ahn2)
+* [The Netherlands (AHN2, las zip, uitgefilterd)] (http://geodata.nationaalgeoregister.nl/ahn2/atom/ahn2_uitgefilterd.xml)
+* [The Netherlands (AHN2, las zip, gefilterd)] (http://geodata.nationaalgeoregister.nl/ahn2/atom/ahn2_gefilterd.xml)
 
 ###Finland
 * [Overall download site, for FTP options] ( http://kartat.kapsi.fi/)
