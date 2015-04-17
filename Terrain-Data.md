@@ -108,6 +108,8 @@ Global combined [topography/bathymetry data set based on SRTM30, manually edited
 * Canada
  * Good [list of sources](http://canadiangis.com/data.php)
 
+* Haiti: 2010 LiDAR data, Point Density: 3.40 pts/m2 [Info] (http://opentopo.sdsc.edu/gridsphere/gridsphere?gs_action=datasetMetadata&cid=geonlidarframeportlet&otCollectionID=OT.072010.32618.1) and [data] (http://waspftp.cis.rit.edu/). License unknown.
+
 ### Europe
 [EU-DEM (30m)](http://www.eea.europa.eu/data-and-maps/data/eu-dem)
 
