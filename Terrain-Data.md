@@ -125,7 +125,7 @@ Global combined [topography/bathymetry data set based on SRTM30, manually edited
 
 Here's a list of more landcover sources: 
 * http://landcover.usgs.gov/landcoverdata.php
-* viewfinderpanoramas.org/dem3.html via @liedman
+* http://viewfinderpanoramas.org/dem3.html via @liedman
 * http://www.imagico.de/map/demsearch.php via @liedman
 * http://www.laszip.org 
 
