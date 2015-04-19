@@ -113,8 +113,9 @@ Global combined [topography/bathymetry data set based on SRTM30, manually edited
 * https://www.data.vic.gov.au/ via @AllanBarger
 * http://data.act.gov.au/ via @AllanBarger
 * https://www2.landgate.wa.gov.au/web/guest/about-slip via @AllanBarger
-* [Tasmanian data can be discovered at this link.](http://maps.thelist.tas.gov.au/listmap/app/list/map?bookmarkId=43108)
+* [Tasmanian data can be discovered at this link.](http://maps.thelist.tas.gov.au/listmap/app/list/mapbookmarkId=43108)
 * [National Elevation Data Framework Portal (NEDF, when it works...)](http://nedf.ga.gov.au/geoportal/catalog/main/home.page)
+
 ### Italy
 
 * [National Geoportal - 20m DTM WCS Service](http://wms.pcn.minambiente.it/wcs/dtm_20m)
