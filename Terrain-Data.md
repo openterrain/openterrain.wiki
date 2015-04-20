@@ -86,15 +86,19 @@ Global combined [topography/bathymetry data set based on SRTM30, manually edited
 * [Switzerland DTM](http://maps.zh.ch/download/hoehen/2014/dtm/) via @GISUster
 * [Switzerland DOM](http://maps.zh.ch/download/hoehen/2014/dom/) via @GISUster
 * [UK OS Terrain (50m)] (https://www.ordnancesurvey.co.uk/opendatadownload/products.html) via @charley_glynn
+* [Sweden (50m)] (http://www.lantmateriet.se/hacket#faq:gsd-hojddata-grid-50)
+* [The Netherlands (AHN2, variety of forms)] (https://www.pdok.nl/nl/search/node/ahn2)
+* [The Netherlands (AHN2, las zip, uitgefilterd)] (http://geodata.nationaalgeoregister.nl/ahn2/atom/ahn2_uitgefilterd.xml)
+* [The Netherlands (AHN2, las zip, gefilterd)] (http://geodata.nationaalgeoregister.nl/ahn2/atom/ahn2_gefilterd.xml)
+
+### Denmark
 * [Denmark DTM (10m)] (http://download.kortforsyningen.dk/content/dhm-2007terr%C3%A6n-10-m-grid)
 * [Denmark DTM (1,6m)] (http://download.kortforsyningen.dk/content/dhm-2007terr%C3%A6n-16-m-grid)
 * [Denmark DTM (0,4m)] (http://download.kortforsyningen.dk/content/dhmterr%C3%A6n-04-m-grid)
 * [Denmark DSM (1,6m)] (http://download.kortforsyningen.dk/content/dhm-2007overflade-16-m-grid)
 * [Denmark DSM (0,4m)] (http://download.kortforsyningen.dk/content/dhmoverflade-04-m-grid)
-* [Sweden (50m)] (http://www.lantmateriet.se/hacket#faq:gsd-hojddata-grid-50)
-* [The Netherlands (AHN2, variety of forms)] (https://www.pdok.nl/nl/search/node/ahn2)
-* [The Netherlands (AHN2, las zip, uitgefilterd)] (http://geodata.nationaalgeoregister.nl/ahn2/atom/ahn2_uitgefilterd.xml)
-* [The Netherlands (AHN2, las zip, gefilterd)] (http://geodata.nationaalgeoregister.nl/ahn2/atom/ahn2_gefilterd.xml)
+* [Danish Geodata Agency - LICENSE - all danish DEMs above](http://download.kortforsyningen.dk/content/vilkaar-og-betingelser) (in danish)
+* Want FTP access to DEMs above? - contact  @neogeografen
 
 ###Finland
 * [Overall download site, for FTP options] ( http://kartat.kapsi.fi/)
