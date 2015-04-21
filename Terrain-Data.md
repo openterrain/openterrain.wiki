@@ -80,6 +80,9 @@ Global combined [topography/bathymetry data set based on SRTM30, manually edited
 [EU-DEM (30m)](http://www.eea.europa.eu/data-and-maps/data/eu-dem)
 
 * [Austria (10m)](https://www.data.gv.at/katalog/dataset/b5de6975-417b-4320-afdb-eb2a9e2a1dbf)
+* Germany
+ * [Berlin (DTM 2m)](http://www.stadtentwicklung.berlin.de/geoinformation/geodateninfrastruktur/de/geodienste/atom.shtml) > [ATKIS® DGM (2m-Rasterweite)](http://fbinter.stadt-berlin.de/fb/berlin/service.jsp?id=a_dgm2@senstadt&type=FEED), [custom open license (attribution)](http://www.stadtentwicklung.berlin.de/geoinformation/download/nutzIII.pdf)
+ * [Hamburg (DTM 1m)](https://www.govdata.de/suchen/-/details/digitales-hohenmodell-hamburg-dgm-11), [Data licence Germany – attribution – version 2.0](https://www.govdata.de/dl-de/by-2-0)
 * [Norway (10m)](http://data.kartverket.no/download/content/geodataprodukter?korttype=3595&aktualitet=All&datastruktur=All&dataskema=All)
 * [Switzerland](http://geolion.zh.ch/geodatensatz/show?nbid=2618) via @GISUster 
 * [Switzerland LIDAR links](http://maps.zh.ch/download/hoehen/2014/lidar/) via @GISUster
