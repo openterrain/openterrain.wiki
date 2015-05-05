@@ -146,3 +146,5 @@ Here's a list of more landcover sources:
 * [GEBCO gridded bathymetry data](http://www.gebco.net/data_and_products/gridded_bathymetry_data) global  seafloor data with 30 arc-second resolution.
 
 * [Multibeam sonar data](http://maps.ngdc.noaa.gov/viewers/multibeam/) from NGDC (National Geophysical Data Center). Original soundings, worldwide, need processing.
+
+* [Bathymetry of Lake Baikal (contour lines)](http://pmd.gfz-potsdam.de/SDDB/showshort.php?id=escidoc:76654) from Helmholtz Centre Potsdam. Licensed CC-BY.
