@@ -50,7 +50,7 @@ Global combined [topography/bathymetry data set based on SRTM30, manually edited
 
 ## Viewfinder Panoramas
 
-Global coverage cleaned and combined from multiple sources, similar to what this OpenTerrain is trying to do:
+Global coverage cleaned and combined from multiple sources, similar to what OpenTerrain is trying to do:
 http://viewfinderpanoramas.org/dem3.html
 
 ## Search tool
