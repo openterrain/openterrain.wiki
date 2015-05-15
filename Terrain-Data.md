@@ -48,6 +48,15 @@ Bathymetry:
 
 Global combined [topography/bathymetry data set based on SRTM30, manually edited by Tom Patterson](http://www.shadedrelief.com/cleantopo2/index.html) of the US National Park Service to remove artifacts and balance the different levels of details. Specifically for use in cartography.
 
+## Viewfinder Panoramas
+
+Global coverage cleaned and combined from multiple sources, similar to what this OpenTerrain is trying to do:
+http://viewfinderpanoramas.org/dem3.html
+
+## Search tool
+A global search tool visualising which countries are covered by which datasets:
+http://www.imagico.de/map/demsearch.php
+
 ##  
 ## Other sources
 
@@ -135,8 +144,6 @@ Global combined [topography/bathymetry data set based on SRTM30, manually edited
 
 Here's a list of more landcover sources: 
 * http://landcover.usgs.gov/landcoverdata.php
-* http://viewfinderpanoramas.org/dem3.html via @liedman
-* http://www.imagico.de/map/demsearch.php via @liedman
 * http://www.laszip.org 
 
 # Bathymetry Data
