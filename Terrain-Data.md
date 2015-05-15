@@ -30,9 +30,14 @@ http://srtm.csi.cgiar.org/.
 NASA global 2014 update:
 http://www2.jpl.nasa.gov/srtm/
 
+void filled "SRTM Plus" update:
+> SRTM Plus is currently available globally at 3-arc-seconds (about 90-meters) pixel spacing. Release at 1-arc-second (about 30-meter) pixel spacing is expected to follow regional releases of other SRTM products during 2014-2015.
+
 [A Cartographic Perspectives article from 2010 with a useful list of sources](https://stamen.slack.com/files/alan/F03CL16GA/tait_2010_some_useful_digital_elevation_datasets.pdf)
 
 ## SRTM30 plus / SRTM15 plus
+
+Note: this is confusing, as here SRTM30 means 30 seconds = 1 km. In the NASA article above, they are in the process of releasing a "SRTM Plus" 30 this year, which means 30 meters.
 
 Global combined [topography/bathymetry data set in 30 second / 15 second resolution](http://topex.ucsd.edu/WWW_html/srtm30_plus.html), combining the following data sources:
 
