@@ -12,7 +12,7 @@ License excerpt:
 DISTRIBUTION
 
 Users are  prohibited from  any commercial,  non-free resale,  or redistribution
-without explicit written permission from CIAT. Users should acknowledge CIAT  as
+without explicit written permission from CIAT. Ushttp://research.bpcrc.osu.edu/GDG/gimpdem.phpers should acknowledge CIAT  as
 the source used  in the creation  of any reports,  publications, new data  sets,
 derived products, or services resulting from the use of this data set. CIAT also
 request  reprints of  any publications  and notification  of any  redistributing
@@ -101,6 +101,7 @@ http://www.imagico.de/map/demsearch.php
 * Germany
  * [Berlin (DTM 2m)](http://www.stadtentwicklung.berlin.de/geoinformation/geodateninfrastruktur/de/geodienste/atom.shtml) > [ATKIS® DGM (2m-Rasterweite)](http://fbinter.stadt-berlin.de/fb/berlin/service.jsp?id=a_dgm2@senstadt&type=FEED), [custom open license (attribution)](http://www.stadtentwicklung.berlin.de/geoinformation/download/nutzIII.pdf)
  * [Hamburg (DTM 1m)](https://www.govdata.de/suchen/-/details/digitales-hohenmodell-hamburg-dgm-11), [Data licence Germany – attribution – version 2.0](https://www.govdata.de/dl-de/by-2-0)
+* [Greenland (30m)](http://research.bpcrc.osu.edu/GDG/gimpdem.php), Data License: "...acknowledge the BPRC Glacier Dynamics Research Group, Ohio State University by name in presentations and publications arising from use of these data."
 * [Norway (10m)](http://data.kartverket.no/download/content/geodataprodukter?korttype=3595&aktualitet=All&datastruktur=All&dataskema=All)
 * [Switzerland](http://geolion.zh.ch/geodatensatz/show?nbid=2618) via @GISUster 
 * [Switzerland LIDAR links](http://maps.zh.ch/download/hoehen/2014/lidar/) via @GISUster
