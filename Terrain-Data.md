@@ -132,7 +132,8 @@ http://www.imagico.de/map/demsearch.php
 * [New Zealand (8m)](https://data.linz.govt.nz/layer/1768-nz-8m-digital-elevation-model-2012/)
 
 ### Australia
-
+* [1 second SRTM Digital Elevation Model of Australia](http://www.ga.gov.au/gisimg/rest/services/topography/dem_1s/ImageServer)
+* [+ More DEM/SRTM/derived webservices available with CC-BY-3.0 licence](http://www.ga.gov.au/data-pubs/web-services/ga-web-services)
 * [Australia sets from data.gov.au](https://data.gov.au/dataset?q=terrain&organization=geoscienceaustralia&sort=extras_harvest_portal+asc%2C+score+desc%2C+metadata_modified+desc&ext_bbox=&ext_prev_extent=95.2734375%2C-52.908902047770255%2C172.6171875%2C7.710991655433229) via @AllanBarger
 * https://data.qld.gov.au/ via @AllanBarger
 * http://data.nsw.gov.au/ via @AllanBarger
