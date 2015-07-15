@@ -103,6 +103,9 @@ http://www.imagico.de/map/demsearch.php
  * [Hamburg (DTM 1m)](https://www.govdata.de/suchen/-/details/digitales-hohenmodell-hamburg-dgm-11), [Data licence Germany – attribution – version 2.0](https://www.govdata.de/dl-de/by-2-0)
 * [Greenland (30m)](http://research.bpcrc.osu.edu/GDG/gimpdem.php), Data License: "...acknowledge the BPRC Glacier Dynamics Research Group, Ohio State University by name in presentations and publications arising from use of these data."
 * [Norway (10m)](http://data.kartverket.no/download/content/geodataprodukter?korttype=3595&aktualitet=All&datastruktur=All&dataskema=All)
+* [Norway Underwater (5m)](http://data.kartverket.no/download/content/sjø-terrengmodell-5m-utm33)
+* [Norway Underwater (25m)](http://data.kartverket.no/download/content/sjø-terrengmodell-25m-utm33)
+* [Norway Underwater (50m)](http://data.kartverket.no/download/content/sjø-terrengmodell-50m-utm33)
 * [Switzerland](http://geolion.zh.ch/geodatensatz/show?nbid=2618) via @GISUster 
 * [Switzerland LIDAR links](http://maps.zh.ch/download/hoehen/2014/lidar/) via @GISUster
 * [Switzerland DTM](http://maps.zh.ch/download/hoehen/2014/dtm/) via @GISUster
