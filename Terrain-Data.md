@@ -108,7 +108,7 @@ http://www.imagico.de/map/demsearch.php
 * [Switzerland DTM](http://maps.zh.ch/download/hoehen/2014/dtm/) via @GISUster
 * [Switzerland DOM](http://maps.zh.ch/download/hoehen/2014/dom/) via @GISUster
 * [UK OS Terrain (50m)] (https://www.ordnancesurvey.co.uk/opendatadownload/products.html) via @charley_glynn
-* [Sweden (50m)] (http://www.lantmateriet.se/hacket#faq:gsd-hojddata-grid-50)
+* [Sweden (50m)] (http://www.lantmateriet.se/sv/Kartor-och-geografisk-information/Kartor/oppna-data/hamta-oppna-geodata/#faq:gsd-hojddata-grid-50), CC BY, version 4.0
 * [The Netherlands (AHN2, variety of forms)] (https://www.pdok.nl/nl/search/node/ahn2)
 * [The Netherlands (AHN2, las zip, uitgefilterd)] (http://geodata.nationaalgeoregister.nl/ahn2/atom/ahn2_uitgefilterd.xml)
 * [The Netherlands (AHN2, las zip, gefilterd)] (http://geodata.nationaalgeoregister.nl/ahn2/atom/ahn2_gefilterd.xml)
