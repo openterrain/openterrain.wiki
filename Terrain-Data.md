@@ -168,3 +168,5 @@ Here's a list of more landcover sources:
 * [Multibeam sonar data](http://maps.ngdc.noaa.gov/viewers/multibeam/) from NGDC (National Geophysical Data Center). Original soundings, worldwide, need processing.
 
 * [Bathymetry of Lake Baikal (contour lines)](http://pmd.gfz-potsdam.de/SDDB/showshort.php?id=escidoc:76654) from Helmholtz Centre Potsdam. Licensed CC-BY.
+
+* [Topobathymetric Elevation Model of San Francisco Bay Area](http://topotools.cr.usgs.gov/coned/sanfrancisco.php) from USGS. 2-meter resolution.
