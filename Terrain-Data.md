@@ -33,7 +33,7 @@ http://www2.jpl.nasa.gov/srtm/
 void filled "SRTM Plus" update:
 > SRTM Plus is currently available globally at 3-arc-seconds (about 90-meters) pixel spacing. Release at 1-arc-second (about 30-meter) pixel spacing is expected to follow regional releases of other SRTM products during 2014-2015.
 
-[A Cartographic Perspectives article from 2010 with a useful list of sources](https://stamen.slack.com/files/alan/F03CL16GA/tait_2010_some_useful_digital_elevation_datasets.pdf)
+[A Cartographic Perspectives article from 2010 with a useful list of sources](http://cartoperspectives.org/index.php/journal/article/viewFile/116/176)
 
 ## SRTM30 plus / SRTM15 plus
 
