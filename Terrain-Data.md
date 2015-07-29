@@ -98,6 +98,7 @@ http://www.imagico.de/map/demsearch.php
 
 * [Austria (10m)](https://www.data.gv.at/katalog/dataset/b5de6975-417b-4320-afdb-eb2a9e2a1dbf)
 * [Austria // Vienna (1m)](https://open.wien.gv.at/site/datensatz/?id=1eda4b16-05e3-43c3-b5b0-ef8276df0701)
+* [Catalonia (Spain)](http://www.icc.cat/vissir3/), [Data License](http://www.icc.cat/eng/Home-ICC/Geoinformacio-digital/Sobre-la-geoinformacio-ICGC/Condicions-d-us)
 * Germany
  * [Berlin (DTM 2m)](http://www.stadtentwicklung.berlin.de/geoinformation/geodateninfrastruktur/de/geodienste/atom.shtml) > [ATKIS® DGM (2m-Rasterweite)](http://fbinter.stadt-berlin.de/fb/berlin/service.jsp?id=a_dgm2@senstadt&type=FEED), [custom open license (attribution)](http://www.stadtentwicklung.berlin.de/geoinformation/download/nutzIII.pdf)
  * [Hamburg (DTM 1m)](https://www.govdata.de/suchen/-/details/digitales-hohenmodell-hamburg-dgm-11), [Data licence Germany – attribution – version 2.0](https://www.govdata.de/dl-de/by-2-0)
