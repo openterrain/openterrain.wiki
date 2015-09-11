@@ -111,7 +111,9 @@ http://www.imagico.de/map/demsearch.php
 * [Switzerland LIDAR links](http://maps.zh.ch/download/hoehen/2014/lidar/) via @GISUster
 * [Switzerland DTM](http://maps.zh.ch/download/hoehen/2014/dtm/) via @GISUster
 * [Switzerland DOM](http://maps.zh.ch/download/hoehen/2014/dom/) via @GISUster
-* [UK OS Terrain (50m)] (https://www.ordnancesurvey.co.uk/opendatadownload/products.html) via @charley_glynn
+* UK
+ * [UK OS Terrain (50m)] (https://www.ordnancesurvey.co.uk/opendatadownload/products.html) via @charley_glynn
+ * [England DTM/DSM (50cm, 1m, 2m)](https://www.geomatics-group.co.uk/GeoCMS/Order.aspx), 72% coverage, UK [Open Government Licence](http://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/) (attribution), [Environment Agency LIDAR data (blog)](https://environmentagency.blog.gov.uk/2015/06/16/free-mapping-data-will-elevate-flood-risk-knowledge/)
 * [Sweden (50m)] (http://www.lantmateriet.se/sv/Kartor-och-geografisk-information/Kartor/oppna-data/hamta-oppna-geodata/#faq:gsd-hojddata-grid-50), CC BY, version 4.0
 * [The Netherlands (AHN2, variety of forms)] (https://www.pdok.nl/nl/search/node/ahn2)
 * [The Netherlands (AHN2, las zip, uitgefilterd)] (http://geodata.nationaalgeoregister.nl/ahn2/atom/ahn2_uitgefilterd.xml)
