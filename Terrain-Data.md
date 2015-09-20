@@ -162,6 +162,8 @@ Here's a list of more landcover sources:
 * http://landcover.usgs.gov/landcoverdata.php
 * http://www.laszip.org 
 
+GlobalLandCover.com provides 30m land cover data, published by the Chinese government. [[license | GlobalLandCover.com-license]]
+
 # Bathymetry Data
 
 * [Measured and estimated seafloor topography](http://topex.ucsd.edu/WWW_html/mar_topo.html) from sonar data and satellite altimetry. Licensed for "educational, research and non-profit purposes", but needs permission for commercial use.
