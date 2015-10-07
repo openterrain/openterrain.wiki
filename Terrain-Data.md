@@ -61,6 +61,20 @@ Global combined [topography/bathymetry data set based on SRTM30, manually edited
 Global coverage cleaned and combined from multiple sources, similar to what OpenTerrain is trying to do:
 http://viewfinderpanoramas.org/dem3.html
 
+
+## EarthEnv-DEM90
+
+A 90m worldwide dataset derived from the CGIAR and ASTER datasets.
+Available from http://www.earthenv.org/DEM.html
+
+Description:
+
+> "...a compilation dataset constructed via rigorous techniques by which ASTER GDEM2 and CGIAR-CSI v4.1 products were fused into a quality-enhanced, consistent grid of elevation estimates that spans ∼91% of the globe. EarthEnv-DEM90 was assembled using methods for seamlessly merging input datasets, thoroughly filling voids, and smoothing data irregularities (e.g. those caused by DEM noise) from the approximated surface."
+
+Research paper describing the creation methods: [EarthEnv-DEM90: A nearly-global, void-free, multi-scale smoothed, 
+90m digital elevation model from fused ASTER and SRTM data](http://www.researchgate.net/publication/259135511_EarthEnv-DEM90_A_nearly-global_void-free_multi-scale_smoothed_90m_digital_elevation_model_from_fused_ASTER_and_SRTM_data)
+
+
 ## Search tool
 A global search tool visualising which countries are covered by which datasets:
 http://www.imagico.de/map/demsearch.php
