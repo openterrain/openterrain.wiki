@@ -166,6 +166,7 @@ http://www.imagico.de/map/demsearch.php
 ### Italy
 
 * [National Geoportal - 20m DTM WCS Service](http://wms.pcn.minambiente.it/wcs/dtm_20m)
+* [Autonomous Province Bolzano/Bozen, South Tyrol - 2.5m DTM](http://www.provinz.bz.it/natur-raum/themen/landeskartografie-download.asp) cc-by 3.0
 
 # Landcover Data
 
