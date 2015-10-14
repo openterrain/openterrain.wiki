@@ -150,6 +150,7 @@ http://www.imagico.de/map/demsearch.php
 ### Oceania
 
 * [New Zealand (8m)](https://data.linz.govt.nz/layer/1768-nz-8m-digital-elevation-model-2012/)
+* [New Zealand (15-25m)](https://lris.scinfo.org.nz/search/category/elevation/)
 
 ### Australia
 * [1 second SRTM Digital Elevation Model of Australia](http://www.ga.gov.au/gisimg/rest/services/topography/dem_1s/ImageServer)
