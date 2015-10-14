@@ -167,6 +167,7 @@ http://www.imagico.de/map/demsearch.php
 
 * [National Geoportal - 20m DTM WCS Service](http://wms.pcn.minambiente.it/wcs/dtm_20m)
 * [Autonomous Province Bolzano/Bozen, South Tyrol - 2.5m DTM](http://www.provinz.bz.it/natur-raum/themen/landeskartografie-download.asp) cc-by 3.0
+* [Regione Siciliana, Sicilia - 2m DTM](http://www.sitr.regione.sicilia.it/geoportale/it/metadata/details/502) cc-by 3.0
 
 # Landcover Data
 
