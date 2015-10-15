@@ -101,7 +101,7 @@ http://www.imagico.de/map/demsearch.php
  * [Interagency Elevation Inventory](http://www.coast.noaa.gov/inventory/#) - Doesn't host data but tells you who does.  A lot of these datasets are located in a GIS office somewhere and if you call and ask.  Some just ask for a hard drive and return shipping, others charge between $50 - $500, some charge more, and some charge a ridiculous amount.
  * [Various US elevation datasets](https://catalog.data.gov/dataset?tags=ifsar) including the 30m, 10m and 3m NED, and some regional IFSAR derived elevation datasets.
  * [Vermont](http://vcgi.vermont.gov/opendata) Click Theme -> Elevation and Derived Products. 1m, 1.4m, 1.6m LiDAR-derived DEM, DSM, normalized DSM, Hillshade, contours, slope, and aspect. Raw LiDAR available [here](http://vcgi.vermont.gov/warehouse/products/ALL-LDR_MIX_LIDAR_STATE_ALL)
-* [New York City] - One-foot DEM derived from LiDAR [NYC DEM](https://data.cityofnewyork.us/City-Government/1-foot-Digital-Elevation-Model-DEM-/dpc8-z3jc)
+* New York City - One-foot DEM derived from LiDAR [NYC DEM](https://data.cityofnewyork.us/City-Government/1-foot-Digital-Elevation-Model-DEM-/dpc8-z3jc)
 
 * Canada
  * Good [list of sources](http://canadiangis.com/data.php)
