@@ -27,11 +27,11 @@ http://srtm.csi.cgiar.org/.
 ```
 ## SRTM 30m
 
-NASA global 2014 update:
+NASA global 2014/15 update:
 http://www2.jpl.nasa.gov/srtm/
 
-void filled "SRTM Plus" update:
-> SRTM Plus is currently available globally at 3-arc-seconds (about 90-meters) pixel spacing. Release at 1-arc-second (about 30-meter) pixel spacing is expected to follow regional releases of other SRTM products during 2014-2015.
+Since September 2015 the whole SRTM data is available with a resolution of 30 meters worldwide and void-filled.
+Direct download: http://e4ftl01.cr.usgs.gov/SRTM/SRTMGL1.003/2000.02.11/
 
 [A Cartographic Perspectives article from 2010 with a useful list of sources](http://cartoperspectives.org/index.php/journal/article/viewFile/116/176)
 
