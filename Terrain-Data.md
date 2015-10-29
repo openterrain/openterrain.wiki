@@ -116,7 +116,7 @@ http://www.imagico.de/map/demsearch.php
 * [Catalonia (Spain)](http://www.icc.cat/vissir3/), [Data License](http://www.icc.cat/eng/Home-ICC/Geoinformacio-digital/Sobre-la-geoinformacio-ICGC/Condicions-d-us)
 * Germany
  * [Berlin (DTM 2m)](http://www.stadtentwicklung.berlin.de/geoinformation/geodateninfrastruktur/de/geodienste/atom.shtml) > [ATKIS® DGM (2m-Rasterweite)](http://fbinter.stadt-berlin.de/fb/berlin/service.jsp?id=a_dgm2@senstadt&type=FEED), [custom open license (attribution)](http://www.stadtentwicklung.berlin.de/geoinformation/download/nutzIII.pdf)
- * [Hamburg (DTM 1m)](https://www.govdata.de/suchen/-/details/digitales-hohenmodell-hamburg-dgm-11), [Data licence Germany – attribution – version 2.0](https://www.govdata.de/dl-de/by-2-0)
+ * [Hamburg (DTM 1m)](https://www.govdata.de/suchen/-/details/digitales-hohenmodell-hamburg-dgm-1), [Data licence Germany – attribution – version 2.0](https://www.govdata.de/dl-de/by-2-0)
 * [Greenland (30m)](http://research.bpcrc.osu.edu/GDG/gimpdem.php), Data License: "...acknowledge the BPRC Glacier Dynamics Research Group, Ohio State University by name in presentations and publications arising from use of these data."
 * [Norway (10m)](http://data.kartverket.no/download/content/geodataprodukter?korttype=3595&aktualitet=All&datastruktur=All&dataskema=All)
 * [Norway Underwater (5m)](http://data.kartverket.no/download/content/sjø-terrengmodell-5m-utm33)
