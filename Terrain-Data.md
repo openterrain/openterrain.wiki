@@ -105,6 +105,7 @@ http://www.imagico.de/map/demsearch.php
 
 * Canada
  * Good [list of sources](http://canadiangis.com/data.php)
+ * [Canadian Digital Elevation Model Mosaic](http://geogratis.gc.ca/api/en/nrcan-rncan/ess-sst/C40ACFBA-C722-4BE1-862E-146B80BE738E.html)
 
 * Haiti: 2010 LiDAR data, Point Density: 3.40 pts/m2. [Info] (http://opentopo.sdsc.edu/gridsphere/gridsphere?gs_action=datasetMetadata&cid=geonlidarframeportlet&otCollectionID=OT.072010.32618.1) and [data] (http://waspftp.cis.rit.edu/). License unknown.
 
