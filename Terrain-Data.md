@@ -119,6 +119,7 @@ http://www.imagico.de/map/demsearch.php
 * Germany
  * [Berlin (DTM 2m)](http://www.stadtentwicklung.berlin.de/geoinformation/geodateninfrastruktur/de/geodienste/atom.shtml) > [ATKIS® DGM (2m-Rasterweite)](http://fbinter.stadt-berlin.de/fb/berlin/service.jsp?id=a_dgm2@senstadt&type=FEED), [custom open license (attribution)](http://www.stadtentwicklung.berlin.de/geoinformation/download/nutzIII.pdf)
  * [Hamburg (DTM 1m)](https://www.govdata.de/suchen/-/details/digitales-hohenmodell-hamburg-dgm-1), [Data licence Germany – attribution – version 2.0](https://www.govdata.de/dl-de/by-2-0)
+ * [Rheinland-Pfalz (DTM 25m)](http://www.lvermgeo.rlp.de/index.php?id=7186) > "Digitales Geländemodell 25 (DGM25)", [Data licence Germany – attribution – version 2.0](https://www.govdata.de/dl-de/by-2-0)
 * [Greenland (30m)](http://research.bpcrc.osu.edu/GDG/gimpdem.php), Data License: "...acknowledge the BPRC Glacier Dynamics Research Group, Ohio State University by name in presentations and publications arising from use of these data."
 * Denmark
  * [Denmark DTM (10m)] (http://download.kortforsyningen.dk/content/dhm-2007terr%C3%A6n-10-m-grid)
