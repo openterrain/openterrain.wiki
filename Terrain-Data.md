@@ -165,6 +165,7 @@ http://www.imagico.de/map/demsearch.php
 * [New Zealand (15-25m)](https://lris.scinfo.org.nz/search/category/elevation/) CC-BY-3.0 / Landcare Data Use License
 
 ### Australia
+* [Digital Elevation Model (DEM) of Australia derived from LiDAR 5 Metre Grid](http://www.ga.gov.au/metadata-gateway/metadata/record/gcat_22be4b55-2465-4320-e053-10a3070a5236): CC-BY-4.0, 245000 km² of data, dataset covers "Australia's populated coastal zone; floodplain surveys within the Murray Darling Basin, and individual surveys of major and minor population centres"
 * [1 second SRTM Digital Elevation Model of Australia](http://www.ga.gov.au/gisimg/rest/services/topography/dem_1s/ImageServer)
 * [+ More DEM/SRTM/derived webservices available with CC-BY-3.0 licence](http://www.ga.gov.au/data-pubs/web-services/ga-web-services)
 * [Australia sets from data.gov.au](https://data.gov.au/dataset?q=terrain&organization=geoscienceaustralia&sort=extras_harvest_portal+asc%2C+score+desc%2C+metadata_modified+desc&ext_bbox=&ext_prev_extent=95.2734375%2C-52.908902047770255%2C172.6171875%2C7.710991655433229) via @AllanBarger
