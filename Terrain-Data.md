@@ -142,6 +142,8 @@ http://www.imagico.de/map/demsearch.php
  * [Norway Underwater (5m)](http://data.kartverket.no/download/content/sjø-terrengmodell-5m-utm33)
  * [Norway Underwater (25m)](http://data.kartverket.no/download/content/sjø-terrengmodell-25m-utm33)
  * [Norway Underwater (50m)](http://data.kartverket.no/download/content/sjø-terrengmodell-50m-utm33)
+* Spain
+ * [Digital Elevation Model (5m)](http://centrodedescargas.cnig.es/CentroDescargas/buscadorCatalogo.do?codFamilia=MDT05). Since 18th December 2016 all data from National Geographic Institute of Spain (IGN) are Open Data. More info at: [official announcement in Spanish (BOE-A-2015-14129)](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2015-14129).
 * Switzerland
  * [Switzerland](http://geolion.zh.ch/geodatensatz/show?nbid=2618) via @GISUster 
  * [Switzerland LIDAR links](http://maps.zh.ch/download/hoehen/2014/lidar/) via @GISUster
