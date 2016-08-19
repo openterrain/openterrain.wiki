@@ -137,6 +137,9 @@ http://www.imagico.de/map/demsearch.php
  * [National Geoportal - 20m DTM WCS Service](http://wms.pcn.minambiente.it/wcs/dtm_20m)
  * [Autonomous Province Bolzano/Bozen, South Tyrol - 2.5m DTM](http://www.provinz.bz.it/natur-raum/themen/landeskartografie-download.asp) cc-by 3.0
  * [Regione Siciliana, Sicilia - 2m DTM](http://www.sitr.regione.sicilia.it/geoportale/it/metadata/details/502) CC BY-SA 3.0 IT
+* Luxembourg
+ * [BD-L-MNT5 - 5m](https://data.public.lu/en/datasets/bd-l-mnt5/) CC-0.
+ * [Modèle numérique de terrain 75m](https://data.public.lu/en/datasets/modele-numerique-de-terrain-75m/) CC-0.
 * Norway
  * [Norway (10m)](http://data.kartverket.no/download/content/geodataprodukter?korttype=3595&aktualitet=All&datastruktur=All&dataskema=All)
  * [Norway Underwater (5m)](http://data.kartverket.no/download/content/sjø-terrengmodell-5m-utm33)
