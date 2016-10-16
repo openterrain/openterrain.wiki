@@ -91,17 +91,19 @@ http://www.imagico.de/map/demsearch.php
 
 * USA
  * [Alaska](http://maps.dggs.alaska.gov/lidar)
+ * [Interagency Elevation Inventory](http://www.coast.noaa.gov/inventory/#) - Doesn't host data but tells you who does.  A lot of these datasets are located in a GIS office somewhere and if you call and ask.  Some just ask for a hard drive and return shipping, others charge between $50 - $500, some charge more, and some charge a ridiculous amount.
  * Minnesota - [LiDAR Elevation Data for Minnesota](http://www.mngeo.state.mn.us/chouse/elevation/lidar.html) has LiDAR data for most of Minnesota, including the Twin Cities.
+ * New York City - One-foot DEM derived from LiDAR [NYC DEM](https://data.cityofnewyork.us/City-Government/1-foot-Digital-Elevation-Model-DEM-/dpc8-z3jc)
+ * [Nationwide LiDAR Datasets Wikipedia Page](http://en.wikipedia.org/wiki/) - Links to web portals.
+ * [NOAA Digital Coast](http://coast.noaa.gov/dataregistry/search/collection) - Hosts NOAA and FEMA LiDAR in addition to assorted bathymetric datasets.
+ * Pennsylvania - [PAMAP Lidar Elevation Data](http://www.dcnr.state.pa.us/topogeo/pamap/lidar/index.htm)
  * Washington - [Puget Sound LiDAR Consortium](http://pugetsoundlidar.ess.washington.edu/) has lots of LiDAR data for Western WA. They do require an account (free registration) to download the data.
  * [National Map](http://viewer.nationalmap.gov/viewer/) - In the process of updating elevation data to higher res where available.
  * [OpenTopography](http://opentopography.org) - Primarily hosts small scientific LiDAR collects but offers on-demand DEM processing and offers direct FTP access for bulk downloads if you ask.
- * [NOAA Digital Coast](http://coast.noaa.gov/dataregistry/search/collection) - Hosts NOAA and FEMA LiDAR in addition to assorted bathymetric datasets.
  * [USGS EROS](http://eros.usgs.gov/elevation-products) maintains a list of large elevation datasets produced by government entities.
- * [Nationwide LiDAR Datasets Wikipedia Page](http://en.wikipedia.org/wiki/) - Links to web portals.
- * [Interagency Elevation Inventory](http://www.coast.noaa.gov/inventory/#) - Doesn't host data but tells you who does.  A lot of these datasets are located in a GIS office somewhere and if you call and ask.  Some just ask for a hard drive and return shipping, others charge between $50 - $500, some charge more, and some charge a ridiculous amount.
  * [Various US elevation datasets](https://catalog.data.gov/dataset?tags=ifsar) including the 30m, 10m and 3m NED, and some regional IFSAR derived elevation datasets.
  * [Vermont](http://vcgi.vermont.gov/opendata) Click Theme -> Elevation and Derived Products. 1m, 1.4m, 1.6m LiDAR-derived DEM, DSM, normalized DSM, Hillshade, contours, slope, and aspect. Raw LiDAR available [here](http://vcgi.vermont.gov/warehouse/products/ALL-LDR_MIX_LIDAR_STATE_ALL)
- * New York City - One-foot DEM derived from LiDAR [NYC DEM](https://data.cityofnewyork.us/City-Government/1-foot-Digital-Elevation-Model-DEM-/dpc8-z3jc)
+
 
 * Canada
  * Good [list of sources](http://canadiangis.com/data.php)
