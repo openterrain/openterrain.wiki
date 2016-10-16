@@ -94,7 +94,7 @@ http://www.imagico.de/map/demsearch.php
  * [Interagency Elevation Inventory](http://www.coast.noaa.gov/inventory/#) - Doesn't host data but tells you who does.  A lot of these datasets are located in a GIS office somewhere and if you call and ask.  Some just ask for a hard drive and return shipping, others charge between $50 - $500, some charge more, and some charge a ridiculous amount.
  * Minnesota - [LiDAR Elevation Data for Minnesota](http://www.mngeo.state.mn.us/chouse/elevation/lidar.html) has LiDAR data for most of Minnesota, including the Twin Cities.
  * New York City - One-foot DEM derived from LiDAR [NYC DEM](https://data.cityofnewyork.us/City-Government/1-foot-Digital-Elevation-Model-DEM-/dpc8-z3jc)
- * [Nationwide LiDAR Datasets Wikipedia Page](http://en.wikipedia.org/wiki/) - Links to web portals.
+ * [Nationwide LiDAR Dataset Wikipedia Page] (https://en.wikipedia.org/wiki/National_Lidar_Dataset_(United_States)) - Links to web portals.
  * [NOAA Digital Coast](http://coast.noaa.gov/dataregistry/search/collection) - Hosts NOAA and FEMA LiDAR in addition to assorted bathymetric datasets.
  * Pennsylvania - [PAMAP Lidar Elevation Data](http://www.dcnr.state.pa.us/topogeo/pamap/lidar/index.htm)
  * Washington - [Puget Sound LiDAR Consortium](http://pugetsoundlidar.ess.washington.edu/) has lots of LiDAR data for Western WA. They do require an account (free registration) to download the data.
