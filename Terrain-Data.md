@@ -147,6 +147,10 @@ http://www.imagico.de/map/demsearch.php
  * [Norway Underwater (5m)](http://data.kartverket.no/download/content/sjø-terrengmodell-5m-utm33)
  * [Norway Underwater (25m)](http://data.kartverket.no/download/content/sjø-terrengmodell-25m-utm33)
  * [Norway Underwater (50m)](http://data.kartverket.no/download/content/sjø-terrengmodell-50m-utm33)
+* Slovenia
+ * [Digital Terrain Model and Digital Surface Model (1m)](http://gis.arso.gov.si/evode/profile.aspx?id=atlas_voda_Lidar@Arso). Correspondence: "In Slovenija we do not have a legislation for licensing access and usage of data. But you can use this data as a open data. It is free of charge to use modify and re-use. 
+Please refer to source: Ministry of the environment and spatial planning, Slovenian environment agency." 
+  
 * Spain
  * [Digital Elevation Model (5m)](http://centrodedescargas.cnig.es/CentroDescargas/buscadorCatalogo.do?codFamilia=MDT05). Since 18th December 2016 all data from National Geographic Institute of Spain (IGN) are Open Data. More info at: [official announcement in Spanish (BOE-A-2015-14129)](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2015-14129).
 * Switzerland
