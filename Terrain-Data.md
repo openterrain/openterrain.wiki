@@ -110,7 +110,7 @@ http://www.imagico.de/map/demsearch.php
  * [Canada (~20m)](https://github.com/openterrain/openterrain/wiki/Terrain-Data)
  * [Alberta (5m)] (http://www.altalis.com/products/terrain/dem.html)
 
-* Haiti: 2010 LiDAR data, Point Density: 3.40 pts/m2. [Info] (http://opentopo.sdsc.edu/gridsphere/gridsphere?gs_action=datasetMetadata&cid=geonlidarframeportlet&otCollectionID=OT.072010.32618.1) and [data] (http://waspftp.cis.rit.edu/). License unknown.
+* Haiti: 2010 LiDAR data, Point Density: 3.40 pts/m2. [Info] (http://opentopo.sdsc.edu/gridsphere/gridsphere?gs_action=datasetMetadata&cid=geonlidarframeportlet&otCollectionID=OT.072010.32618.1) and [data] (http://waspftp.cis.rit.edu/). public domain: "The Haiti campaign was funded by the World Bank and the Global Facility for Disaster Recovery and Recovery (GFDRR) and have made all data available in the public domain."
 
 ### Europe
 [EU-DEM (30m)](http://www.eea.europa.eu/data-and-maps/data/eu-dem)
