@@ -143,7 +143,7 @@ http://www.imagico.de/map/demsearch.php
  * [2m Most of the Country] (http://kartat.kapsi.fi/files/korkeusmalli_2m/kaikki/etrs89/ascii_grid/)
 * Italy
  * [National Geoportal - 20m DTM WCS Service] (http://wms.pcn.minambiente.it/wcs/dtm_20m)
-   [                   *                    ] (http://www.sinanet.isprambiente.it/it/sia-ispra/download-mais/dem20/view)
+ (http://www.sinanet.isprambiente.it/it/sia-ispra/download-mais/dem20/view)
  * [Autonomous Province Bolzano/Bozen, South Tyrol - 2.5m DTM](http://www.provinz.bz.it/natur-raum/themen/landeskartografie-download.asp) cc-by 3.0
  * [Regione Siciliana, Sicilia - 2m DTM](http://www.sitr.regione.sicilia.it/geoportale/it/metadata/details/502) CC BY-SA 3.0 IT
  * [Regione Piemonte 10m] (http://www.datigeo-piem-download.it/direct/Geoportale/RegionePiemonte/DTM10/DTM10.zip)
