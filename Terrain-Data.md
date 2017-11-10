@@ -126,6 +126,7 @@ http://www.imagico.de/map/demsearch.php
  * [Hamburg (DTM 1m)](https://www.govdata.de/suchen/-/details/digitales-hohenmodell-hamburg-dgm-1), [Data licence Germany – attribution – version 2.0](https://www.govdata.de/dl-de/by-2-0)
  * [Rheinland-Pfalz (DTM 25m)](http://www.vermkv.service24.rlp.de/opendat/dgm25/dgm25.zip) > "Digitales Geländemodell 25 (DGM25)", [Data licence Germany – attribution – version 2.0](https://www.govdata.de/dl-de/by-2-0)
  * [Thüringen - 25m] (http://geoportal.geoportal-th.de/hoehendaten/dgm25_landesweit_th.zip)
+ * Nordrhein-Westfalen: [DTM 1m](https://open.nrw/dataset/0c6796e5-9eca-4ae6-8b32-1fcc5ae5c481bkg) or [Lidar points](https://open.nrw/dataset/a0bee703-82db-4cf8-8001-f8d76bc4b115bkg), License: [Datenlizenz Deutschland Namensnennung 2.0](https://www.govdata.de/dl-de/by-2-0)
 * [Greenland (30m)](http://research.bpcrc.osu.edu/GDG/gimpdem.php), Data License: "...acknowledge the BPRC Glacier Dynamics Research Group, Ohio State University by name in presentations and publications arising from use of these data."
 * Denmark
  * [Denmark DTM (10m)] (http://download.kortforsyningen.dk/content/dhm-2007terr%C3%A6n-10-m-grid)
