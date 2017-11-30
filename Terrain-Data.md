@@ -142,6 +142,7 @@ http://www.imagico.de/map/demsearch.php
  * [Overall download site, for FTP options] ( http://kartat.kapsi.fi/)
  * [10m Full Country] (http://kartat.kapsi.fi/files/korkeusmalli_10m/hila_10m/etrs89/)
  * [2m Most of the Country] (http://kartat.kapsi.fi/files/korkeusmalli_2m/kaikki/etrs89/ascii_grid/)
+ * [Many sources of terrain resolution inc Lidar data](https://tiedostopalvelu.maanmittauslaitos.fi/tp/kartta?lang=en)
 * Italy
  * [National Geoportal - 20m DTM WCS Service] (http://wms.pcn.minambiente.it/wcs/dtm_20m)
  (http://www.sinanet.isprambiente.it/it/sia-ispra/download-mais/dem20/view)
