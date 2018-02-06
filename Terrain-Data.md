@@ -202,6 +202,9 @@ Please refer to source: Ministry of the environment and spatial planning, Sloven
 * [National Elevation Data Framework Portal (NEDF, when it works...)](http://nedf.ga.gov.au/geoportal/catalog/main/home.page)
 
 
+### Polar
+* [CryoSat Antarctica DEM 1.2](https://earth.esa.int/web/guest/missions/esa-operational-eo-missions/cryosat/news/-/article/cryosat-antarctica-dem-1-2-now-available-online)
+
 
 # Landcover Data
 
