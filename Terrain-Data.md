@@ -116,71 +116,72 @@ http://www.imagico.de/map/demsearch.php
 [EU-DEM (30m)](http://www.eea.europa.eu/data-and-maps/data/eu-dem)
 
 * Austria
- * [Austria (10m)](https://www.data.gv.at/katalog/dataset/b5de6975-417b-4320-afdb-eb2a9e2a1dbf)
- * [Austria // Vienna (1m)](https://open.wien.gv.at/site/datensatz/?id=1eda4b16-05e3-43c3-b5b0-ef8276df0701)
+ - [Austria (10m)](https://www.data.gv.at/katalog/dataset/b5de6975-417b-4320-afdb-eb2a9e2a1dbf)
+ - [Austria // Vienna (1m)](https://open.wien.gv.at/site/datensatz/?id=1eda4b16-05e3-43c3-b5b0-ef8276df0701)
 * [Catalonia (Spain)](http://www.icc.cat/vissir3/), [Data License](http://www.icc.cat/eng/Home-ICC/Geoinformacio-digital/Sobre-la-geoinformacio-ICGC/Condicions-d-us)
 * Belgium
- * [Flanders (DTM25m)] (https://overheid.vlaanderen.be/producten-diensten/digitaal-hoogtemodel-dhmv)
+ - [Flanders (DTM25m)](https://overheid.vlaanderen.be/producten-diensten/digitaal-hoogtemodel-dhmv)
 * Germany
- * [Berlin (DTM 2m)](http://www.stadtentwicklung.berlin.de/geoinformation/geodateninfrastruktur/de/geodienste/atom.shtml) > [ATKIS® DGM (2m-Rasterweite)](http://fbinter.stadt-berlin.de/fb/berlin/service.jsp?id=a_dgm2@senstadt&type=FEED), [custom open license (attribution)](http://www.stadtentwicklung.berlin.de/geoinformation/download/nutzIII.pdf)
- * [Hamburg (DTM 1m)](https://www.govdata.de/suchen/-/details/digitales-hohenmodell-hamburg-dgm-1), [Data licence Germany – attribution – version 2.0](https://www.govdata.de/dl-de/by-2-0)
- * [Rheinland-Pfalz (DTM 25m)](http://www.vermkv.service24.rlp.de/opendat/dgm25/dgm25.zip) > "Digitales Geländemodell 25 (DGM25)", [Data licence Germany – attribution – version 2.0](https://www.govdata.de/dl-de/by-2-0)
- * [Thüringen - 25m] (http://geoportal.geoportal-th.de/hoehendaten/dgm25_landesweit_th.zip)
- * Nordrhein-Westfalen: [DTM 1m](https://open.nrw/dataset/0c6796e5-9eca-4ae6-8b32-1fcc5ae5c481bkg) or [Lidar points](https://open.nrw/dataset/a0bee703-82db-4cf8-8001-f8d76bc4b115bkg), License: [Datenlizenz Deutschland Namensnennung 2.0](https://www.govdata.de/dl-de/by-2-0)
+ - [Berlin (DTM 2m)](http://www.stadtentwicklung.berlin.de/geoinformation/geodateninfrastruktur/de/geodienste/atom.shtml) > [ATKIS® DGM (2m-Rasterweite)](http://fbinter.stadt-berlin.de/fb/berlin/service.jsp?id=a_dgm2@senstadt&type=FEED), [custom open license (attribution)](http://www.stadtentwicklung.berlin.de/geoinformation/download/nutzIII.pdf)
+ - [Hamburg (DTM 1m)](https://www.govdata.de/suchen/-/details/digitales-hohenmodell-hamburg-dgm-1), [Data licence Germany – attribution – version 2.0](https://www.govdata.de/dl-de/by-2-0)
+ - [Rheinland-Pfalz (DTM 25m)](http://www.vermkv.service24.rlp.de/opendat/dgm25/dgm25.zip) > "Digitales Geländemodell 25 (DGM25)", [Data licence Germany – attribution – version 2.0](https://www.govdata.de/dl-de/by-2-0)
+ - [Thüringen - 25m](http://geoportal.geoportal-th.de/hoehendaten/dgm25_landesweit_th.zip)
+ - Nordrhein-Westfalen: [DTM 1m](https://open.nrw/dataset/0c6796e5-9eca-4ae6-8b32-1fcc5ae5c481bkg) or [Lidar points](https://open.nrw/dataset/a0bee703-82db-4cf8-8001-f8d76bc4b115bkg), License: [Datenlizenz Deutschland Namensnennung 2.0](https://www.govdata.de/dl-de/by-2-0)
 * [Greenland (30m)](http://research.bpcrc.osu.edu/GDG/gimpdem.php), Data License: "...acknowledge the BPRC Glacier Dynamics Research Group, Ohio State University by name in presentations and publications arising from use of these data."
 * Denmark
- * [Denmark DTM (10m)] (http://download.kortforsyningen.dk/content/dhm-2007terr%C3%A6n-10-m-grid)
- * [Denmark DTM (1,6m)] (http://download.kortforsyningen.dk/content/dhm-2007terr%C3%A6n-16-m-grid)
- * [Denmark DTM (0,4m)] (http://download.kortforsyningen.dk/content/dhmterr%C3%A6n-04-m-grid)
- * [Denmark DSM (1,6m)] (http://download.kortforsyningen.dk/content/dhm-2007overflade-16-m-grid)
- * [Denmark DSM (0,4m)] (http://download.kortforsyningen.dk/content/dhmoverflade-04-m-grid)
- * [Danish Geodata Agency - LICENSE - all danish DEMs above](http://download.kortforsyningen.dk/content/vilkaar-og-betingelser) (in danish)
- * Want FTP access to DEMs above? - contact  @neogeografen
+ - [Denmark DTM (10m)](http://download.kortforsyningen.dk/content/dhm-2007terr%C3%A6n-10-m-grid)
+ - [Denmark DTM (1,6m)](http://download.kortforsyningen.dk/content/dhm-2007terr%C3%A6n-16-m-grid)
+ - [Denmark DTM (0,4m)](http://download.kortforsyningen.dk/content/dhmterr%C3%A6n-04-m-grid)
+ - [Denmark DSM (1,6m)](http://download.kortforsyningen.dk/content/dhm-2007overflade-16-m-grid)
+ - [Denmark DSM (0,4m)](http://download.kortforsyningen.dk/content/dhmoverflade-04-m-grid)
+ - [Danish Geodata Agency - LICENSE - all danish DEMs above](http://download.kortforsyningen.dk/content/vilkaar-og-betingelser) (in danish)
+ - Want FTP access to DEMs above? - contact  @neogeografen
 * France
- * [Nord-Pas-de-Calais - 10m] (https://www.data.gouv.fr/fr/datasets/mnt-raster-nord-pas-de-calais-ppige-2012-2013-2/)
+ - [Nord-Pas-de-Calais - 10m](https://www.data.gouv.fr/fr/datasets/mnt-raster-nord-pas-de-calais-ppige-2012-2013-2/)
 * Finland
- * [Overall download site, for FTP options] ( http://kartat.kapsi.fi/)
- * [10m Full Country] (http://kartat.kapsi.fi/files/korkeusmalli_10m/hila_10m/etrs89/)
- * [2m Most of the Country] (http://kartat.kapsi.fi/files/korkeusmalli_2m/kaikki/etrs89/ascii_grid/)
- * [Many sources of terrain resolution. inc. Lidar data of terrain and forestry height] (https://tiedostopalvelu.maanmittauslaitos.fi/tp/kartta?lang=en)
+ - [Overall download site, for FTP options]( http://kartat.kapsi.fi/)
+ - [10m Full Country](http://kartat.kapsi.fi/files/korkeusmalli_10m/hila_10m/etrs89/)
+ - [2m Most of the Country](http://kartat.kapsi.fi/files/korkeusmalli_2m/kaikki/etrs89/ascii_grid/)
+ - [Many sources of terrain resolution. inc. Lidar data of terrain and forestry height](https://tiedostopalvelu.maanmittauslaitos.fi/tp/kartta?lang=en)
 * Italy
- * [National Geoportal - 20m DTM WCS Service] (http://wms.pcn.minambiente.it/wcs/dtm_20m)
- (http://www.sinanet.isprambiente.it/it/sia-ispra/download-mais/dem20/view)
- * [Autonomous Province Bolzano/Bozen, South Tyrol - 2.5m DTM](http://www.provinz.bz.it/natur-raum/themen/landeskartografie-download.asp) cc-by 3.0
- * [Regione Siciliana, Sicilia - 2m DTM](http://www.sitr.regione.sicilia.it/geoportale/it/metadata/details/502) CC BY-SA 3.0 IT
- * [Regione Piemonte 10m] (http://www.datigeo-piem-download.it/direct/Geoportale/RegionePiemonte/DTM10/DTM10.zip)
- * [Regione Süd-Tirol 5/10m] (ftp://downloads.provinz.bz.it/maps/download/DTM5m_asc.zip
-                          and ftp://downloads.provinz.bz.it/maps/download/DTM10m_asc.zip)
+ - [National Geoportal - 20m DTM WCS Service](http://wms.pcn.minambiente.it/wcs/dtm_20m) - 
+ [Download](http://www.sinanet.isprambiente.it/it/sia-ispra/download-mais/dem20/view)
+ - [Autonomous Province Bolzano/Bozen, South Tyrol - 2.5m DTM](http://www.provinz.bz.it/natur-raum/themen/landeskartografie-download.asp) cc-by 3.0
+ - [Regione Siciliana, Sicilia - 2m DTM](http://www.sitr.regione.sicilia.it/geoportale/it/metadata/details/502) CC BY-SA 3.0 IT
+ - [Regione Piemonte 10m](http://www.datigeo-piem-download.it/direct/Geoportale/RegionePiemonte/DTM10/DTM10.zip)
+ - [Regione Süd-Tirol 5m](ftp://downloads.provinz.bz.it/maps/download/DTM5m_asc.zip)
+ - [Regione Süd-Tirol 10m](ftp://downloads.provinz.bz.it/maps/download/DTM10m_asc.zip)
 * Luxembourg
- * [BD-L-MNT5 - 5m](https://data.public.lu/en/datasets/bd-l-mnt5/) CC-0.
- * [Modèle numérique de terrain 75m](https://data.public.lu/en/datasets/modele-numerique-de-terrain-75m/) CC-0.
+ - [BD-L-MNT5 - 5m](https://data.public.lu/en/datasets/bd-l-mnt5/) CC-0.
+ - [Modèle numérique de terrain 75m](https://data.public.lu/en/datasets/modele-numerique-de-terrain-75m/) CC-0.
 * Norway
- * [Norway (10m)](http://data.kartverket.no/download/content/geodataprodukter?korttype=3595&aktualitet=All&datastruktur=All&dataskema=All)
- * [Norway Underwater (5m)](http://data.kartverket.no/download/content/sjø-terrengmodell-5m-utm33)
- * [Norway Underwater (25m)](http://data.kartverket.no/download/content/sjø-terrengmodell-25m-utm33)
- * [Norway Underwater (50m)](http://data.kartverket.no/download/content/sjø-terrengmodell-50m-utm33)
+ - [Norway (10m)](http://data.kartverket.no/download/content/geodataprodukter?korttype=3595&aktualitet=All&datastruktur=All&dataskema=All)
+ - [Norway Underwater (5m)](http://data.kartverket.no/download/content/sjø-terrengmodell-5m-utm33)
+ - [Norway Underwater (25m)](http://data.kartverket.no/download/content/sjø-terrengmodell-25m-utm33)
+ - [Norway Underwater (50m)](http://data.kartverket.no/download/content/sjø-terrengmodell-50m-utm33)
 * Slovenia
- * [Digital Terrain Model and Digital Surface Model (1m)](http://gis.arso.gov.si/evode/profile.aspx?id=atlas_voda_Lidar@Arso). Correspondence: "In Slovenija we do not have a legislation for licensing access and usage of data. But you can use this data as a open data. It is free of charge to use modify and re-use. 
+ - [Digital Terrain Model and Digital Surface Model (1m)](http://gis.arso.gov.si/evode/profile.aspx?id=atlas_voda_Lidar@Arso). Correspondence: "In Slovenija we do not have a legislation for licensing access and usage of data. But you can use this data as a open data. It is free of charge to use modify and re-use. 
 Please refer to source: Ministry of the environment and spatial planning, Slovenian environment agency." 
   
 * Spain
- * [Digital Elevation Model (5m)](http://centrodedescargas.cnig.es/CentroDescargas/buscadorCatalogo.do?codFamilia=MDT05). Since 18th December 2016 all data from National Geographic Institute of Spain (IGN) are Open Data. More info at: [official announcement in Spanish (BOE-A-2015-14129)](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2015-14129).
+ - [Digital Elevation Model (5m)](http://centrodedescargas.cnig.es/CentroDescargas/buscadorCatalogo.do?codFamilia=MDT05). Since 18th December 2016 all data from National Geographic Institute of Spain (IGN) are Open Data. More info at: [official announcement in Spanish (BOE-A-2015-14129)](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2015-14129).
 * Switzerland
- * [Switzerland DTM 200m] (https://shop.swisstopo.admin.ch/en/products/height_models/dhm25200)
- * [Kanton Zürich](http://geolion.zh.ch/geodatensatz/show?nbid=2618) via @GISUster 
- * [Kanton Zürich LIDAR links](http://maps.zh.ch/download/hoehen/2014/lidar/) via @GISUster
- * [Kanton Zürich DTM](http://maps.zh.ch/download/hoehen/2014/dtm/) via @GISUster
- * [Kanton Zürich DOM](http://maps.zh.ch/download/hoehen/2014/dom/) via @GISUster
+ - [Switzerland DTM 200m](https://shop.swisstopo.admin.ch/en/products/height_models/dhm25200)
+ - [Kanton Zürich](http://geolion.zh.ch/geodatensatz/show?nbid=2618) via @GISUster 
+ - [Kanton Zürich LIDAR links](http://maps.zh.ch/download/hoehen/2014/lidar/) via @GISUster
+ - [Kanton Zürich DTM](http://maps.zh.ch/download/hoehen/2014/dtm/) via @GISUster
+ - [Kanton Zürich DOM](http://maps.zh.ch/download/hoehen/2014/dom/) via @GISUster
 * UK
- * [UK OS Terrain (50m)] (https://www.ordnancesurvey.co.uk/opendatadownload/products.html) via @charley_glynn
- * [England DTM/DSM (50cm, 1m, 2m)](https://www.geomatics-group.co.uk/GeoCMS/Order.aspx), 72% coverage, UK [Open Government Licence](http://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/) (attribution), [Environment Agency LIDAR data (blog)](https://environmentagency.blog.gov.uk/2015/06/16/free-mapping-data-will-elevate-flood-risk-knowledge/)
- * [Wales DTM/DSM (25cm, 50cm, 1m and 2m)](http://lle.gov.wales/Catalogue/Item/LidarCompositeDataset/?lang=en), 70% coverage, UK [Open Government Licence](http://www.nationalarchives.gov.uk/doc/open-government-licence/version/2/)
-* [Sweden (50m)] (http://www.lantmateriet.se/sv/Kartor-och-geografisk-information/Kartor/oppna-data/hamta-oppna-geodata/#faq:gsd-hojddata-grid-50), CC BY, version 4.0
+ - [UK OS Terrain (50m)](https://www.ordnancesurvey.co.uk/opendatadownload/products.html) via @charley_glynn
+ - [England DTM/DSM (50cm, 1m, 2m)](https://www.geomatics-group.co.uk/GeoCMS/Order.aspx), 72% coverage, UK [Open Government Licence](http://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/) (attribution), [Environment Agency LIDAR data (blog)](https://environmentagency.blog.gov.uk/2015/06/16/free-mapping-data-will-elevate-flood-risk-knowledge/)
+ - [Wales DTM/DSM (25cm, 50cm, 1m and 2m)](http://lle.gov.wales/Catalogue/Item/LidarCompositeDataset/?lang=en), 70% coverage, UK [Open Government Licence](http://www.nationalarchives.gov.uk/doc/open-government-licence/version/2/)
+* Sweden  
+ - [Sweden (50m)](http://www.lantmateriet.se/sv/Kartor-och-geografisk-information/Kartor/oppna-data/hamta-oppna-geodata/#faq:gsd-hojddata-grid-50), CC BY, version 4.0
 * The Netherlands
- * [Netherlands (AHN2, variety of forms)] (https://www.pdok.nl/nl/search/node/ahn2)
- * [Netherlands (AHN2, las zip, uitgefilterd)] (http://geodata.nationaalgeoregister.nl/ahn2/atom/ahn2_uitgefilterd.xml)
- * [Netherlands (AHN2, las zip, gefilterd)] (http://geodata.nationaalgeoregister.nl/ahn2/atom/ahn2_gefilterd.xml)
- * [Netherlands (AHN2, variety of forms)] (https://www.pdok.nl/nl/ahn3-downloads)
+ - [Netherlands (AHN2, variety of forms)](https://www.pdok.nl/nl/search/node/ahn2)
+ - [Netherlands (AHN2, las zip, uitgefilterd)](http://geodata.nationaalgeoregister.nl/ahn2/atom/ahn2_uitgefilterd.xml)
+ - [Netherlands (AHN2, las zip, gefilterd)](http://geodata.nationaalgeoregister.nl/ahn2/atom/ahn2_gefilterd.xml)
+ - [Netherlands (AHN2, variety of forms)](https://www.pdok.nl/nl/ahn3-downloads)
 
 
 ### Oceania
