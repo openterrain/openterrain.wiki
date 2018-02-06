@@ -203,7 +203,9 @@ Please refer to source: Ministry of the environment and spatial planning, Sloven
 
 
 ### Polar
-* [CryoSat Antarctica DEM 1.2](https://earth.esa.int/web/guest/missions/esa-operational-eo-missions/cryosat/news/-/article/cryosat-antarctica-dem-1-2-now-available-online)
+* [Bedmap2 - Ice thickness and subglacial topographic model of Antarctic](https://www.bas.ac.uk/project/bedmap-2/#about)
+* [CryoSat Antarctica DEM 1.2 (2km)](https://earth.esa.int/web/guest/missions/esa-operational-eo-missions/cryosat/news/-/article/cryosat-antarctica-dem-1-2-now-available-online)
+* [ArcticDEM (2m/5m)](https://www.pgc.umn.edu/data/arcticdem/)
 
 
 # Landcover Data
