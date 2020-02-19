@@ -2,6 +2,8 @@
 
 PLEASE ADD TO THIS LIST! We are looking for any free terrain data for anywhere in the world! Please include links. Also PLEASE INCLUDE THE LICENSE IF YOU KNOW IT! If you're not sure, add a link anyway! If it's obviously NOT free data, then don't add it, please.
 
+
+
 ## SRTM 90m
 
 CGIAR-CSI's post-processed claims to be the "highest quality SRTM dataset available." [More info: PROCESSED SRTM DATA VERSION 4.1](http://www.cgiar-csi.org/data/srtm-90m-digital-elevation-database-v4-1)
@@ -25,6 +27,16 @@ Jarvis A., H.I. Reuter, A.  Nelson, E. Guevara, 2008, Hole-filled  seamless SRTM
 data V4, International  Centre for Tropical  Agriculture (CIAT), available  from
 http://srtm.csi.cgiar.org/.
 ```
+
+## NASADEM 30m
+
+NASADEM global (Merged DEM Global 1 arc second) 2020 update:
+https://lpdaac.usgs.gov/news/release-nasadem-data-products/
+
+"NASADEM extends the legacy of the Shuttle Radar Topography Mission (SRTM) by improving the digital elevation model (DEM) height accuracy and data coverage as well as providing additional SRTM radar-related data products. The improvements were achieved by reprocessing the original SRTM radar signal data and telemetry data with updated algorithms and auxiliary data not available at the time of the original SRTM processing."
+
+NASADEM are distributed in 1° by 1° tiles and consist of all land between 60° N and 56° S latitude. This accounts for about 80% of Earth’s total landmass.
+
 ## SRTM 30m
 
 NASA global 2014/15 update:
