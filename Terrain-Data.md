@@ -162,7 +162,6 @@ http://www.imagico.de/map/demsearch.php
  [Download](http://www.sinanet.isprambiente.it/it/sia-ispra/download-mais/dem20/view)
  - [Autonomous Province Bolzano/Bozen, South Tyrol - 2.5m DTM](http://www.provinz.bz.it/natur-raum/themen/landeskartografie-download.asp) cc-by 3.0
  - [Regione Siciliana, Sicilia - 2m DTM](http://www.sitr.regione.sicilia.it/geoportale/it/metadata/details/502) CC BY-SA 3.0 IT
- - [Regione Piemonte 10m 1991](http://www.datigeo-piem-download.it/direct/Geoportale/RegionePiemonte/DTM10/DTM10.zip) CC BY 2.5
  - [Regione Piemonte 5m 2009-2011](http://www.geoportale.piemonte.it/geonetworkrp/srv/ita/metadata.show?id=2552&currTab=rndt) CC BY 2.5
  - [Regione Süd-Tirol 5m](ftp://downloads.provinz.bz.it/maps/download/DTM5m_asc.zip)
  - [Regione Süd-Tirol 10m](ftp://downloads.provinz.bz.it/maps/download/DTM10m_asc.zip)
