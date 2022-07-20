@@ -189,6 +189,7 @@ Please refer to source: Ministry of the environment and spatial planning, Sloven
  - [UK OS Terrain (50m)](https://www.ordnancesurvey.co.uk/opendatadownload/products.html) via @charley_glynn
  - [England DTM/DSM (50cm, 1m, 2m)](https://www.geomatics-group.co.uk/GeoCMS/Order.aspx), 72% coverage, UK [Open Government Licence](http://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/) (attribution), [Environment Agency LIDAR data (blog)](https://environmentagency.blog.gov.uk/2015/06/16/free-mapping-data-will-elevate-flood-risk-knowledge/)
  - [Wales DTM/DSM (25cm, 50cm, 1m and 2m)](http://lle.gov.wales/Catalogue/Item/LidarCompositeDataset/?lang=en), 70% coverage, UK [Open Government Licence](http://www.nationalarchives.gov.uk/doc/open-government-licence/version/2/)
+ - [Scotland DTM/DSM (1m, Outer Hebrides at 25cm and 50cm)](https://remotesensingdata.gov.scot/data#/list), UK [Open Government Licence](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/)
 * Sweden  
  - [Sweden (50m)](http://www.lantmateriet.se/sv/Kartor-och-geografisk-information/Kartor/oppna-data/hamta-oppna-geodata/#faq:gsd-hojddata-grid-50), CC BY, version 4.0
 * The Netherlands
