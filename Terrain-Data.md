@@ -180,7 +180,7 @@ Please refer to source: Ministry of the environment and spatial planning, Sloven
 * Spain
  - [Digital Elevation Model (5m)](http://centrodedescargas.cnig.es/CentroDescargas/buscadorCatalogo.do?codFamilia=MDT05). Since 18th December 2016 all data from National Geographic Institute of Spain (IGN) are Open Data. More info at: [official announcement in Spanish (BOE-A-2015-14129)](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2015-14129).
 * Switzerland
- - [Switzerland DTM 200m](https://shop.swisstopo.admin.ch/en/products/height_models/dhm25200)
+ - [Switzerland DEM 0.5m](https://www.swisstopo.admin.ch/en/geodata/height/alti3d.html)
  - [Kanton Zürich](http://geolion.zh.ch/geodatensatz/show?nbid=2618) via @GISUster 
  - [Kanton Zürich LIDAR links](http://maps.zh.ch/download/hoehen/2014/lidar/) via @GISUster
  - [Kanton Zürich DTM](http://maps.zh.ch/download/hoehen/2014/dtm/) via @GISUster
