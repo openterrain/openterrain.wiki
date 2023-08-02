@@ -172,6 +172,8 @@ http://www.imagico.de/map/demsearch.php
  - [Regione Siciliana, Sicilia - 2m DTM](http://www.sitr.regione.sicilia.it/geoportale/it/metadata/details/502) CC BY-SA 3.0 IT
  - [Regione Piemonte 5m 2009-2011](http://www.geoportale.piemonte.it/geonetworkrp/srv/ita/metadata.show?id=2552&currTab=rndt) CC BY 2.5
 * Luxembourg
+ - [LiDAR 2019 - Modèle numérique de terrain - 50cm DTM](https://data.public.lu/en/datasets/lidar-2019-modele-numerique-de-terrain-mnt/) CC-0
+ - [LiDAR 2019 - Modèle numérique de la surface - 50cm DSM](https://data.public.lu/en/datasets/lidar-2019-modele-numerique-de-la-surface-mns/) CC-0
  - [BD-L-MNT5 - 5m](https://data.public.lu/en/datasets/bd-l-mnt5/) CC-0.
  - [Modèle numérique de terrain 75m](https://data.public.lu/en/datasets/modele-numerique-de-terrain-75m/) CC-0.
 * Norway
