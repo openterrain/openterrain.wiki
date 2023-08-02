@@ -150,8 +150,8 @@ http://www.imagico.de/map/demsearch.php
  - [Danish Geodata Agency - LICENSE - all danish DEMs above](http://download.kortforsyningen.dk/content/vilkaar-og-betingelser) (in danish)
  - Want FTP access to DEMs above? - contact  @neogeografen
 * France
- - [BD ALTI (75m)](http://professionnels.ign.fr/bdalti)
- - [Nord-Pas-de-Calais - 10m](https://www.data.gouv.fr/fr/datasets/mnt-raster-nord-pas-de-calais-ppige-2012-2013-2/)
+ - [RGE ALTI (1m and 5m)](https://geoservices.ign.fr/rgealti)
+ - [BD ALTI (25m)](https://geoservices.ign.fr/bdalti)
 * Finland
  - [Overall download site, for FTP options]( http://kartat.kapsi.fi/)
  - [10m Full Country](http://kartat.kapsi.fi/files/korkeusmalli_10m/hila_10m/etrs89/)
