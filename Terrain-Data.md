@@ -161,10 +161,10 @@ http://www.imagico.de/map/demsearch.php
  - [National Geoportal - 20m DTM WCS Service](http://wms.pcn.minambiente.it/wcs/dtm_20m) - 
  [Download](http://www.sinanet.isprambiente.it/it/sia-ispra/download-mais/dem20/view)
  - [Autonomous Province Bolzano/Bozen, South Tyrol - 2.5m DTM](http://www.provinz.bz.it/natur-raum/themen/landeskartografie-download.asp) cc-by 3.0
+ - [Autonomous Province Bolzano/Bozen, South Tyrol - 5m](ftp://downloads.provinz.bz.it/maps/download/DTM5m_asc.zip)
+ - [Autonomous Province Bolzano/Bozen, South Tyrol - 10m](ftp://downloads.provinz.bz.it/maps/download/DTM10m_asc.zip)
  - [Regione Siciliana, Sicilia - 2m DTM](http://www.sitr.regione.sicilia.it/geoportale/it/metadata/details/502) CC BY-SA 3.0 IT
  - [Regione Piemonte 5m 2009-2011](http://www.geoportale.piemonte.it/geonetworkrp/srv/ita/metadata.show?id=2552&currTab=rndt) CC BY 2.5
- - [Regione Süd-Tirol 5m](ftp://downloads.provinz.bz.it/maps/download/DTM5m_asc.zip)
- - [Regione Süd-Tirol 10m](ftp://downloads.provinz.bz.it/maps/download/DTM10m_asc.zip)
 * Luxembourg
  - [BD-L-MNT5 - 5m](https://data.public.lu/en/datasets/bd-l-mnt5/) CC-0.
  - [Modèle numérique de terrain 75m](https://data.public.lu/en/datasets/modele-numerique-de-terrain-75m/) CC-0.
