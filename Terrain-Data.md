@@ -196,8 +196,9 @@ Please refer to source: Ministry of the environment and spatial planning, Sloven
  - [Netherlands (AHN2, variety of forms)](https://www.pdok.nl/nl/search/node/ahn2)
  - [Netherlands (AHN2, las zip, uitgefilterd)](http://geodata.nationaalgeoregister.nl/ahn2/atom/ahn2_uitgefilterd.xml)
  - [Netherlands (AHN2, las zip, gefilterd)](http://geodata.nationaalgeoregister.nl/ahn2/atom/ahn2_gefilterd.xml)
- - [Netherlands (AHN2, variety of forms)](https://www.pdok.nl/nl/ahn3-downloads)
-
+ - [Netherlands (AHN3, variety of forms)](https://app.pdok.nl/ahn3-downloadpage/)
+ - [Netherlands (AHN3, variety of forms)](https://app.pdok.nl/ahn3-downloadpage/)
+ - [Netherlands (AHN4, 0.5m DTM/DSM)](https://service.pdok.nl/rws/ahn/atom/index.xml)
 
 ### Oceania
 
