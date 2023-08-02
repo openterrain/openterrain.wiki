@@ -134,13 +134,12 @@ http://www.imagico.de/map/demsearch.php
 * [Catalonia (Spain)](http://www.icc.cat/vissir3/), [Data License](http://www.icc.cat/eng/Home-ICC/Geoinformacio-digital/Sobre-la-geoinformacio-ICGC/Condicions-d-us)
 * Belgium
  - [Flanders (DTM25m)](https://overheid.vlaanderen.be/producten-diensten/digitaal-hoogtemodel-dhmv)
-* Germany
- - [Berlin (DTM 2m)](http://www.stadtentwicklung.berlin.de/geoinformation/geodateninfrastruktur/de/geodienste/atom.shtml) > [ATKIS® DGM (2m-Rasterweite)](http://fbinter.stadt-berlin.de/fb/berlin/service.jsp?id=a_dgm2@senstadt&type=FEED), [custom open license (attribution)](http://www.stadtentwicklung.berlin.de/geoinformation/download/nutzIII.pdf)
- - [Hamburg (DTM 1m)](https://www.govdata.de/suchen/-/details/digitales-hohenmodell-hamburg-dgm-1), [Data licence Germany – attribution – version 2.0](https://www.govdata.de/dl-de/by-2-0)
- - [Rheinland-Pfalz (DTM 25m)](http://www.vermkv.service24.rlp.de/opendat/dgm25/dgm25.zip) > "Digitales Geländemodell 25 (DGM25)", [Data licence Germany – attribution – version 2.0](https://www.govdata.de/dl-de/by-2-0)
- - [Thüringen - 25m](http://geoportal.geoportal-th.de/hoehendaten/dgm25_landesweit_th.zip)
- - Nordrhein-Westfalen: [DTM 1m](https://open.nrw/dataset/0c6796e5-9eca-4ae6-8b32-1fcc5ae5c481bkg) or [Lidar points](https://open.nrw/dataset/a0bee703-82db-4cf8-8001-f8d76bc4b115bkg), License: [Datenlizenz Deutschland Namensnennung 2.0](https://www.govdata.de/dl-de/by-2-0)
-* [Greenland (30m)](http://research.bpcrc.osu.edu/GDG/gimpdem.php), Data License: "...acknowledge the BPRC Glacier Dynamics Research Group, Ohio State University by name in presentations and publications arising from use of these data."
+* Czechia
+ - [ČÚZK ZABAGED®](https://geoportal.cuzk.cz/(S(yebdni24oc1v3xu1ulewaxj0))/Default.aspx?lng=EN&mode=TextMeta&text=vyskopisZBG&side=vyskopis&head_tab=sekce-02-gp&menu=30) – CC BY 4.0
+   - Digital Terrain Model of the Czech Republic, 5th Generation (DMR 5G) – TIN LIDAR; 0.18/0.3m mean error
+   - Digital Terrain Model of the Czech Republic, 4th Generation (DMR 4G) – 5m LIDAR; 0.3/1.0 mean error
+   - Digital Surface Model of the Czech Republic, 1st Generation (DMP 1G) – TIN LIDAR; 0.4/0.7 mean error
+   - and other derived products (contours, INSPIRE datasets)
 * Denmark
  - [Denmark DTM (10m)](http://download.kortforsyningen.dk/content/dhm-2007terr%C3%A6n-10-m-grid)
  - [Denmark DTM (1,6m)](http://download.kortforsyningen.dk/content/dhm-2007terr%C3%A6n-16-m-grid)
@@ -149,6 +148,13 @@ http://www.imagico.de/map/demsearch.php
  - [Denmark DSM (0,4m)](http://download.kortforsyningen.dk/content/dhmoverflade-04-m-grid)
  - [Danish Geodata Agency - LICENSE - all danish DEMs above](http://download.kortforsyningen.dk/content/vilkaar-og-betingelser) (in danish)
  - Want FTP access to DEMs above? - contact  @neogeografen
+* Germany
+ - [Berlin (DTM 2m)](http://www.stadtentwicklung.berlin.de/geoinformation/geodateninfrastruktur/de/geodienste/atom.shtml) > [ATKIS® DGM (2m-Rasterweite)](http://fbinter.stadt-berlin.de/fb/berlin/service.jsp?id=a_dgm2@senstadt&type=FEED), [custom open license (attribution)](http://www.stadtentwicklung.berlin.de/geoinformation/download/nutzIII.pdf)
+ - [Hamburg (DTM 1m)](https://www.govdata.de/suchen/-/details/digitales-hohenmodell-hamburg-dgm-1), [Data licence Germany – attribution – version 2.0](https://www.govdata.de/dl-de/by-2-0)
+ - [Rheinland-Pfalz (DTM 25m)](http://www.vermkv.service24.rlp.de/opendat/dgm25/dgm25.zip) > "Digitales Geländemodell 25 (DGM25)", [Data licence Germany – attribution – version 2.0](https://www.govdata.de/dl-de/by-2-0)
+ - [Thüringen - 25m](http://geoportal.geoportal-th.de/hoehendaten/dgm25_landesweit_th.zip)
+ - Nordrhein-Westfalen: [DTM 1m](https://open.nrw/dataset/0c6796e5-9eca-4ae6-8b32-1fcc5ae5c481bkg) or [Lidar points](https://open.nrw/dataset/a0bee703-82db-4cf8-8001-f8d76bc4b115bkg), License: [Datenlizenz Deutschland Namensnennung 2.0](https://www.govdata.de/dl-de/by-2-0)
+* [Greenland (30m)](http://research.bpcrc.osu.edu/GDG/gimpdem.php), Data License: "...acknowledge the BPRC Glacier Dynamics Research Group, Ohio State University by name in presentations and publications arising from use of these data."
 * France
  - [RGE ALTI (1m and 5m)](https://geoservices.ign.fr/rgealti)
  - [BD ALTI (25m)](https://geoservices.ign.fr/bdalti)
