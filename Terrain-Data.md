@@ -208,6 +208,13 @@ Please refer to source: Ministry of the environment and spatial planning, Sloven
  - [Netherlands (AHN3, variety of forms)](https://app.pdok.nl/ahn3-downloadpage/)
  - [Netherlands (AHN4, 0.5m DTM/DSM)](https://service.pdok.nl/rws/ahn/atom/index.xml)
 
+
+### Asia
+
+* Taiwan
+ - [Taiwan (2016, 20m)](https://data.gov.tw/dataset/35430) [OGDL v1.0](https://data.gov.tw/license)
+ - [Taiwan (2022, 20m)](https://data.gov.tw/dataset/35430) [OGDL v1.0](https://data.gov.tw/license): Parts of Hsinchu/Miaoli no included.
+
 ### Oceania
 
 * [New Zealand (8m)](https://data.linz.govt.nz/layer/1768-nz-8m-digital-elevation-model-2012/) CC-BY-3.0
