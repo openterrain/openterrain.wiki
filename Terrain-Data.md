@@ -201,13 +201,8 @@ Please refer to source: Ministry of the environment and spatial planning, Sloven
 * Sweden  
  - [Sweden (50m)](http://www.lantmateriet.se/sv/Kartor-och-geografisk-information/Kartor/oppna-data/hamta-oppna-geodata/#faq:gsd-hojddata-grid-50), CC BY, version 4.0
 * The Netherlands
- - [Netherlands (AHN2, variety of forms)](https://www.pdok.nl/nl/search/node/ahn2)
- - [Netherlands (AHN2, las zip, uitgefilterd)](http://geodata.nationaalgeoregister.nl/ahn2/atom/ahn2_uitgefilterd.xml)
- - [Netherlands (AHN2, las zip, gefilterd)](http://geodata.nationaalgeoregister.nl/ahn2/atom/ahn2_gefilterd.xml)
- - [Netherlands (AHN3, variety of forms)](https://app.pdok.nl/ahn3-downloadpage/)
  - [Netherlands (AHN3, variety of forms)](https://app.pdok.nl/ahn3-downloadpage/)
  - [Netherlands (AHN4, 0.5m DTM/DSM)](https://service.pdok.nl/rws/ahn/atom/index.xml)
-
 
 ### Asia
 
