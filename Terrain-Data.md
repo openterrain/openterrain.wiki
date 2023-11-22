@@ -88,9 +88,10 @@ Research paper describing the creation methods: [EarthEnv-DEM90: A nearly-global
 90m digital elevation model from fused ASTER and SRTM data](http://www.researchgate.net/publication/259135511_EarthEnv-DEM90_A_nearly-global_void-free_multi-scale_smoothed_90m_digital_elevation_model_from_fused_ASTER_and_SRTM_data)
 
 
-## Search tool
-A global search tool visualising which countries are covered by which datasets:
-http://www.imagico.de/map/demsearch.php
+## Search tools
+
+* A global search tool visualising which countries are covered by which datasets: http://www.imagico.de/map/demsearch.php
+* Map based OpenDEM Searcher: https://opendem.info/opendemsearcher.html
 
 ##  
 ## Other sources
