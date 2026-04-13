@@ -182,6 +182,8 @@ Research paper describing the creation methods: [EarthEnv-DEM90: A nearly-global
  - [Norway Underwater (5m)](http://data.kartverket.no/download/content/sjø-terrengmodell-5m-utm33)
  - [Norway Underwater (25m)](http://data.kartverket.no/download/content/sjø-terrengmodell-25m-utm33)
  - [Norway Underwater (50m)](http://data.kartverket.no/download/content/sjø-terrengmodell-50m-utm33)
+* Portugal
+ - [Portugal (50 cm and 2 m)] (https://cdd.dgterritorio.gov.pt/dgt-fe/catalogos/colecoes?filter=LiDAR+-+Modelos+Digitais+do+Relevo) 
 * Slovenia
  - [Digital Terrain Model and Digital Surface Model (1m)](http://gis.arso.gov.si/evode/profile.aspx?id=atlas_voda_Lidar@Arso). Correspondence: "In Slovenija we do not have a legislation for licensing access and usage of data. But you can use this data as a open data. It is free of charge to use modify and re-use. 
 Please refer to source: Ministry of the environment and spatial planning, Slovenian environment agency." 
